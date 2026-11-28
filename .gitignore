@@ -1,0 +1,17 @@
+# Corpora are fetched on demand by ./scripts/fetch-corpora.sh (`make
+# fetch-corpora`) and are not committed: sources.lock records the sha256
+# of the one each model was built from, and every refresh release
+# attaches them.
+#
+# NOTE the leading path: a pattern containing a slash is anchored to this
+# file, so a bare `corpora/*.txt` would match only at the repo root and
+# silently ignore nothing.
+predict/corpora/*.txt
+predict/corpora/*.part
+
+# Cargo build output, and the pack manifests `make packs` writes.
+/target/
+/dist/
+
+# Python's bytecode, which importing a script writes beside it.
+__pycache__/

@@ -1,0 +1,2534 @@
+# Language packs: what a device installs. `make packs` turns this file into
+# one manifest per pack (see crates/osk-data/src/pack.rs) under dist/packs/.
+#
+# Every predict/<id>.fst + predict/<id>.ngram.bin pair is a pack of its own,
+# with the [prediction] licence and source below, so it needs only a name.
+# A language's keyboard layouts join its pack ([layouts]); a language with
+# layouts and no model yet is a pack of its layouts alone. The input-method
+# packs, the text rules, the emoji picker and the offensive-word lists are
+# listed in full further down.
+#
+# make-packs refuses a committed data file that no pack claims, and a
+# language with files but no name here, so nothing ships unlisted.
+
+[prediction]
+license = { name = "CC BY 2.0 FR", url = "https://creativecommons.org/licenses/by/2.0/fr/", share_alike = false }
+source  = { name = "Tatoeba", url = "https://tatoeba.org/" }
+
+[prediction.names]
+ab  = "Abkhaz"
+abr = "Abron"
+abs = "Ambonese Malay"
+ace = "Acehnese"
+acf = "Saint Lucian Creole"
+ach = "Acholi"
+ada = "Dangme"
+ady = "Adyghe"
+af  = "Afrikaans"
+ahr = "Ahirani"
+ajg = "Aja"
+ak  = "Akan"
+alz = "Alur"
+am  = "Amharic"
+ami = "Amis"
+an  = "Aragonese"
+ar  = "Arabic"
+as  = "Assamese"
+anp = "Angika"
+ast = "Asturian"
+av  = "Avar"
+awa = "Awadhi"
+ay  = "Aymara"
+az  = "Azerbaijani"
+azb = "South Azerbaijani"
+ba  = "Bashkir"
+ban = "Balinese"
+bar = "Bavarian"
+bas = "Basaa"
+bbc = "Batak Toba"
+bci = "Baoulé"
+bcl = "Central Bikol"
+be  = "Belarusian"
+bem = "Bemba"
+ber = "Tamazight (Tifinagh)"
+bew = "Betawi"
+bfy = "Bagheli"
+bg  = "Bulgarian"
+bgn = "Western Balochi"
+bgq = "Bagri"
+bho = "Bhojpuri"
+bi  = "Bislama"
+bin = "Edo"
+bjn = "Banjar"
+blk = "Pa'O"
+bm  = "Bambara"
+bn  = "Bengali"
+bns = "Bundeli"
+bo  = "Tibetan"
+bpr = "Koronadal Blaan"
+bpy = "Bishnupriya Manipuri"
+br  = "Breton"
+brh = "Brahui"
+brx = "Bodo"
+bs  = "Bosnian"
+bss = "Akoose"
+btm = "Batak Mandailing"
+bto = "Rinconada Bikol"
+bts = "Batak Simalungun"
+btx = "Karo (Batak Karo)"
+bum = "Bulu"
+bxr = "Buryat"
+ca  = "Catalan"
+cce = "Chopi"
+cdo = "Eastern Min"
+ce  = "Chechen"
+ceb = "Cebuano"
+ch  = "Chamorro"
+chw = "Chuwabu"
+ckb = "Central Kurdish (Sorani)"
+cnh = "Hakha Chin"
+cnr = "Montenegrin"
+co  = "Corsican"
+cop = "Coptic"
+cor = "Cornish"
+crh = "Crimean Tatar"
+crk = "Plains Cree"
+crs = "Seychellois Creole"
+cs  = "Czech"
+csb = "Kashubian"
+csw = "Swampy Cree"
+cu  = "Church Slavonic"
+cv  = "Chuvash"
+cy  = "Welsh"
+da  = "Danish"
+dag = "Dagbani"
+dar = "Dargwa"
+de  = "German"
+dga = "Dagaare"
+dik = "Dinka"
+diq = "Zazaki (Southern Zaza)"
+dje = "Zarma"
+dng = "Dungan"
+dnj = "Dan"
+doi = "Dogri"
+dsb = "Lower Sorbian"
+dtp = "Kadazandusun"
+dty = "Dotyali"
+dv  = "Dhivehi"
+dyu = "Jula (Dioula)"
+dz  = "Dzongkha"
+ee  = "Ewe"
+efi = "Efik"
+egl = "Emilian"
+el  = "Greek"
+en  = "English"
+eo  = "Esperanto"
+es  = "Spanish"
+et  = "Estonian"
+eu  = "Basque"
+ewo = "Ewondo"
+ext = "Extremaduran"
+fa  = "Persian"
+fat = "Fante"
+ff  = "Fula"
+fi  = "Finnish"
+gax = "Southern Oromo"
+gbm = "Garhwali"
+fil = "Filipino"
+fj  = "Fijian"
+fo  = "Faroese"
+fon = "Fon"
+fr  = "French"
+fur = "Friulian"
+fy  = "West Frisian"
+ga  = "Irish"
+gag = "Gagauz"
+gcf = "Guadeloupean Creole"
+gcr = "Guianan Creole"
+gd  = "Scottish Gaelic"
+gil = "Kiribati (Gilbertese)"
+gl  = "Galician"
+glk = "Gilaki"
+glv = "Manx"
+gmv = "Gamo"
+gn  = "Guarani"
+gor = "Gorontalo"
+gpe = "Ghanaian Pidgin"
+grt = "Garo"
+grt-Beng = "Garo (Bengali script)"
+gsw = "Alemannic (Swiss German, Alsatian)"
+gu  = "Gujarati"
+guc = "Wayuu"
+gur = "Farefare"
+gux = "Gourmanché"
+guz = "Gusii"
+gvl = "Gulay"
+ha  = "Hausa"
+hac = "Gorani"
+hak = "Hakka"
+haw = "Hawaiian"
+he  = "Hebrew"
+heh = "Hehe"
+hi  = "Hindi"
+hi-Latn = "Hinglish (Hindi in Latin letters)"
+hif = "Fiji Hindi"
+hil = "Hiligaynon"
+hlb = "Halbi"
+hne = "Chhattisgarhi"
+hnn = "Hanunoo"
+ho  = "Hiri Motu"
+hr  = "Croatian"
+hrx = "Hunsrik"
+hsb = "Upper Sorbian"
+ht  = "Haitian Creole"
+hu  = "Hungarian"
+hvn = "Hawu"
+hwc = "Hawaiian Pidgin"
+hy  = "Armenian"
+ia  = "Interlingua"
+iba = "Iban"
+ibb = "Ibibio"
+id  = "Indonesian"
+ig  = "Igbo"
+igl = "Igala"
+ii  = "Nuosu"
+ilo = "Iloko (Ilocano)"
+inh = "Ingush"
+is  = "Icelandic"
+iso = "Isoko"
+it  = "Italian"
+iu  = "Inuktitut"
+ium = "Iu Mien"
+jam = "Jamaican Patois"
+jax = "Jambi Malay"
+jv  = "Javanese"
+ka  = "Georgian"
+kaa = "Karakalpak"
+kab = "Kabyle"
+kac = "Jingpho (Kachin)"
+kam = "Kamba"
+kbd = "Kabardian"
+kbp = "Kabiye"
+kde = "Makonde"
+kea = "Cape Verdean Creole"
+kek = "Q'eqchi'"
+kfq = "Korku"
+kfy = "Kumaoni"
+kg  = "Kongo"
+kha = "Khasi"
+khw = "Khowar"
+ki  = "Kikuyu"
+kiu = "Kirmanjki (Northern Zazaki)"
+kj  = "Kwanyama"
+kjp = "Eastern Pwo Karen"
+kk  = "Kazakh"
+kl  = "Greenlandic"
+km  = "Khmer"
+kmb = "Kimbundu"
+kn  = "Kannada"
+knc = "Kanuri"
+kne = "Kankanaey"
+koi = "Komi-Permyak"
+kok = "Konkani"
+koo = "Konzo"
+kpv = "Komi-Zyrian"
+krc = "Karachay-Balkar"
+kri = "Krio"
+krj = "Kinaray-a"
+krl = "Karelian"
+kru = "Kurukh"
+ks  = "Kashmiri"
+ksh = "Kölsch"
+ksw = "Sgaw Karen"
+ktu = "Kituba"
+ku  = "Kurdish (Kurmanji)"
+kum = "Kumyk"
+kwy = "Koongo"
+ky  = "Kyrgyz"
+la  = "Latin"
+lad = "Ladino (Judaeo-Spanish)"
+laj = "Lango"
+lb  = "Luxembourgish"
+lbe = "Lak"
+lew = "Ledo Kaili"
+lez = "Lezgian"
+lg  = "Luganda"
+lgg = "Lugbara"
+lhu = "Lahu"
+li  = "Limburgish"
+lij = "Ligurian"
+liv = "Livonian"
+ljp = "Lampung Api"
+lld = "Ladin"
+lmo = "Lombard"
+ln  = "Lingala"
+lo  = "Lao"
+lt  = "Lithuanian"
+ltg = "Latgalian"
+lu  = "Luba-Katanga (Kiluba)"
+lua = "Luba-Kasai (Tshiluba)"
+luo = "Luo (Dholuo)"
+lus = "Mizo"
+lv  = "Latvian"
+mad = "Madurese"
+mag = "Magahi"
+mai = "Maithili"
+mak = "Makassarese"
+mas = "Maasai"
+mdf = "Moksha"
+men = "Mende"
+mer = "Meru"
+mfa = "Kelantan-Pattani Malay"
+mfp = "Makassar Malay"
+mg  = "Malagasy"
+mgh = "Makhuwa-Meetto"
+mhr = "Meadow Mari"
+mi  = "Māori"
+min = "Minangkabau"
+mjl = "Mandeali"
+mk  = "Macedonian"
+mkw = "Kituba"
+ml  = "Malayalam"
+mn  = "Mongolian"
+mni = "Meitei"
+mni-Beng = "Meitei (Bengali script)"
+mnk = "Mandinka"
+mnw = "Mon"
+mos = "Mossi (Mooré)"
+mqj = "Mamasa"
+mr  = "Marathi"
+mrj = "Hill Mari"
+mrw = "Maranao"
+ms  = "Malay"
+mt  = "Maltese"
+mui = "Musi"
+mww = "Hmong Daw (White Hmong)"
+my  = "Burmese"
+myx = "Masaaba"
+myv = "Erzya"
+mzn = "Mazandarani"
+nah = "Nahuatl"
+nan = "Southern Min"
+nap = "Neapolitan"
+nd  = "Northern Ndebele"
+ndc = "Ndau"
+nds = "Low German"
+ne  = "Nepali"
+new = "Newari (Nepal Bhasa)"
+ng  = "Ndonga"
+ngl = "Lomwe"
+nia = "Nias"
+nij = "Ngaju"
+niu = "Niuean"
+nl  = "Dutch"
+nn  = "Norwegian Nynorsk"
+no  = "Norwegian (Bokmål)"
+noe = "Nimadi"
+nr  = "Southern Ndebele"
+nso = "Northern Sotho"
+nup = "Nupe"
+ny  = "Chichewa"
+nyf = "Giryama"
+nyn = "Nkore"
+nyy = "Nyakyusa"
+oc  = "Occitan"
+ojb = "Northwestern Ojibwe"
+olo = "Livvi-Karelian"
+om  = "Oromo"
+or  = "Odia"
+os  = "Ossetian"
+otw = "Ottawa"
+pa  = "Punjabi"
+pag = "Pangasinan"
+pam = "Kapampangan"
+pap = "Papiamento"
+pcd = "Picard"
+pcm = "Nigerian Pidgin"
+pfl = "Palatine German"
+pl  = "Polish"
+pmf = "Pamona"
+pms = "Piedmontese"
+pnb = "Western Punjabi (Shahmukhi)"
+pnt = "Pontic Greek"
+ps  = "Pashto"
+quh = "South Bolivian Quechua"
+quy = "Ayacucho Quechua"
+raj = "Rajasthani (Marwari)"
+pt  = "Portuguese"
+qu  = "Quechua"
+quc = "K'iche'"
+qug = "Kichwa (Chimborazo)"
+quz = "Cusco Quechua"
+rcf = "Réunion Creole"
+rki = "Arakanese"
+rkt = "Rangpuri"
+rm  = "Romansh"
+rmn = "Balkan Romani"
+rmy = "Vlax Romani"
+rn  = "Kirundi"
+ro  = "Romanian"
+ru  = "Russian"
+rue = "Rusyn"
+rw  = "Kinyarwanda"
+sa  = "Sanskrit"
+sah = "Sakha (Yakut)"
+sas = "Sasak"
+sat = "Santali"
+sc  = "Sardinian"
+scn = "Sicilian"
+sco = "Scots"
+sd  = "Sindhi"
+sd-Deva = "Sindhi (Devanagari)"
+sda = "Toraja-Sa'dan"
+sdc = "Sassarese"
+sdh = "Southern Kurdish"
+seh = "Sena"
+sg  = "Sango"
+sgc = "Kipsigis"
+sgj = "Surgujia"
+sgs = "Samogitian"
+shn = "Shan"
+si  = "Sinhala"
+sid = "Sidamo"
+sjp = "Surjapuri"
+sk  = "Slovak"
+skg = "Sakalava Malagasy"
+skr = "Saraiki"
+sl  = "Slovenian"
+sm  = "Samoan"
+sme = "Northern Sami"
+sn  = "Shona"
+so  = "Somali"
+sop = "Songe"
+spp = "Supyire"
+sq  = "Albanian"
+sr  = "Serbian"
+sr-Latn = "Serbian (Latin)"
+srn = "Sranan Tongo"
+ss  = "Swati"
+st  = "Southern Sotho"
+su  = "Sundanese"
+suk = "Sukuma"
+sv  = "Swedish"
+sw  = "Swahili"
+syl-Sylo = "Sylheti (Syloti Nagri)"
+syr = "Syriac"
+szl = "Silesian"
+ta  = "Tamil"
+tab = "Tabasaran"
+tcy = "Tulu"
+tdd = "Tai Nuea"
+tdx = "Tandroy-Mahafaly Malagasy"
+te  = "Telugu"
+teo = "Teso"
+tet = "Tetum"
+tg  = "Tajik"
+th  = "Thai"
+ti  = "Tigrinya"
+tiv = "Tiv"
+tk  = "Turkmen"
+tkl = "Tokelauan"
+tll = "Tetela"
+tly = "Talysh"
+tn  = "Tswana"
+to  = "Tongan"
+tpi = "Tok Pisin"
+tr  = "Turkish"
+trp = "Kokborok"
+ts  = "Tsonga"
+tsc = "Tswa"
+tsg = "Tausug"
+tt  = "Tatar"
+ttj = "Tooro"
+tum = "Tumbuka"
+tuv = "Turkana"
+tvl = "Tuvaluan"
+ty  = "Tahitian"
+tyv = "Tuvan"
+udm = "Udmurt"
+ug  = "Uyghur"
+uk  = "Ukrainian"
+umb = "Umbundu"
+unr = "Mundari"
+ur  = "Urdu"
+uz  = "Uzbek"
+vai = "Vai"
+ve  = "Venda"
+vec = "Venetian"
+vel = "Veluws"
+vep = "Veps"
+vi  = "Vietnamese"
+vls = "West Flemish"
+vmf = "East Franconian"
+vmw = "Makhuwa"
+vro = "Võro"
+wa  = "Walloon"
+wal = "Wolaytta"
+war = "Waray"
+wo  = "Wolof"
+wsg = "Gondi (Adilabad)"
+xal = "Kalmyk"
+xh  = "Xhosa"
+xmf = "Mingrelian"
+xmm = "Manado Malay"
+xnr = "Kangri"
+xon = "Konkomba"
+yaf = "Yaka"
+yao = "Yao"
+yi  = "Yiddish"
+yo  = "Yoruba"
+yrk = "Nenets"
+yua = "Yucatec Maya"
+za  = "Zhuang"
+zea = "Zeelandic"
+zne = "Zande"
+zu  = "Zulu"
+
+# The dialect flags (predict/<lang>.dialects.bin: which varieties of a
+# language use a word, and its spellings across them) of the languages
+# that have them, with the licences and sources they add to those
+# languages' packs. make-packs refuses a table with no entry here.
+[prediction.dialects.en]
+licenses = [
+  { name = "ESDB permission notice (Kevin Atkinson)", url = "https://github.com/en-wl/wordlist/blob/v2/Copyright", share_alike = false },
+  { name = "Apache-2.0 (Harper's dictionary)", url = "https://www.apache.org/licenses/LICENSE-2.0", share_alike = false },
+]
+sources = [
+  { name = "English Speller Database (SCOWLv2)", url = "https://github.com/en-wl/wordlist", lock = "dialects/en", input = "esdb-scowl-pre.txt" },
+  { name = "Harper's English dictionary (harper-core 3.0.0)", url = "https://github.com/automattic/harper", lock = "dialects/en", input = "harper-dictionary.dict" },
+]
+
+[prediction.dialects.pt]
+licenses = [
+  { name = "CC BY-SA 4.0 (Wiktionary)", url = "https://creativecommons.org/licenses/by-sa/4.0/", share_alike = true },
+]
+sources = [
+  { name = "Wiktionary's Portuguese entries, as extracted by kaikki.org", url = "https://kaikki.org/dictionary/Portuguese/", lock = "dialects/pt", input = "kaikki-pt.jsonl.gz" },
+]
+
+[prediction.dialects.es]
+licenses = [
+  { name = "CC BY-SA 4.0 (Wiktionary)", url = "https://creativecommons.org/licenses/by-sa/4.0/", share_alike = true },
+]
+sources = [
+  { name = "Wiktionary's Spanish entries, as extracted by kaikki.org", url = "https://kaikki.org/dictionary/Spanish/", lock = "dialects/es", input = "kaikki-es.jsonl.gz" },
+]
+
+# The word lists of the languages written without spaces between words
+# (wordbreak/<lang>.txt, scripts/fetch-word-lists.sh), which cut their
+# text into words in the trainer, the keyboard and the measure, with the
+# licences and sources they add to those languages' packs. make-packs
+# refuses a list with no entry here.
+[prediction.wordbreak.th]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+  { name = "ICU License (ICU 1.8.1 to 57.1)", url = "https://github.com/unicode-org/icu/blob/release-79.1/LICENSE", share_alike = false },
+]
+sources = [
+  { name = "ICU's Thai word-break dictionary (thaidict.txt, ICU 79.1)", url = "https://github.com/unicode-org/icu/blob/release-79.1/icu4c/source/data/brkitr/dictionaries/thaidict.txt", lock = "predict/th", input = "wordbreak/th.txt" },
+]
+
+# Lao's list carries its authors' BSD notice in its header, as ICU has it
+# (the notice is that header's; NOTICES.md).
+[prediction.wordbreak.lo]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+  { name = "ICU License (ICU 1.8.1 to 57.1)", url = "https://github.com/unicode-org/icu/blob/release-79.1/LICENSE", share_alike = false },
+  { name = "BSD-2-Clause (the Lao Word List, Brian Eugene Wilson and Robert Martin Campbell)", url = "https://github.com/unicode-org/icu/blob/release-79.1/icu4c/source/data/brkitr/dictionaries/laodict.txt", share_alike = false },
+]
+sources = [
+  { name = "ICU's Lao word-break dictionary (laodict.txt, ICU 79.1), from the Lao Word List", url = "https://github.com/unicode-org/icu/blob/release-79.1/icu4c/source/data/brkitr/dictionaries/laodict.txt", lock = "predict/lo", input = "wordbreak/lo.txt" },
+]
+
+# Khmer's is ICU's own; Burmese's is LeRoy Benjamin Sharon's word list,
+# which carries his BSD notice in its header, as ICU has it (NOTICES.md).
+[prediction.wordbreak.km]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+  { name = "ICU License (ICU 1.8.1 to 57.1)", url = "https://github.com/unicode-org/icu/blob/release-79.1/LICENSE", share_alike = false },
+]
+sources = [
+  { name = "ICU's Khmer word-break dictionary (khmerdict.txt, ICU 79.1)", url = "https://github.com/unicode-org/icu/blob/release-79.1/icu4c/source/data/brkitr/dictionaries/khmerdict.txt", lock = "predict/km", input = "wordbreak/km.txt" },
+]
+
+[prediction.wordbreak.my]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+  { name = "ICU License (ICU 1.8.1 to 57.1)", url = "https://github.com/unicode-org/icu/blob/release-79.1/LICENSE", share_alike = false },
+  { name = "BSD-3-Clause-style (the Burmese word list, LeRoy Benjamin Sharon)", url = "https://github.com/unicode-org/icu/blob/release-79.1/icu4c/source/data/brkitr/dictionaries/burmesedict.txt", share_alike = false },
+]
+sources = [
+  { name = "ICU's Burmese word-break dictionary (burmesedict.txt, ICU 79.1), from LeRoy Benjamin Sharon's Myanmar word list", url = "https://github.com/unicode-org/icu/blob/release-79.1/icu4c/source/data/brkitr/dictionaries/burmesedict.txt", lock = "predict/my", input = "wordbreak/my.txt" },
+]
+
+# Shan's, Mon's, Sgaw Karen's and Pa'O's are their syllables, those their
+# FineWeb-2 text writes twice or more (build-syllables, `make
+# syllable-lists`): no list of their words is to be had, so each syllable
+# is a word to the trainer, the keyboard and the measure. Arakanese's and
+# Eastern Pwo Karen's are those their wikis write.
+[prediction.wordbreak.shn]
+licenses = [
+  { name = "ODC-By 1.0 (FineWeb-2)", url = "https://opendatacommons.org/licenses/by/1-0/", share_alike = false },
+]
+sources = [
+  { name = "Shan's syllables in FineWeb-2's text (revision af9c133), as build-syllables lists them", url = "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2", lock = "predict/shn", input = "wordbreak/shn.txt" },
+]
+
+[prediction.wordbreak.mnw]
+licenses = [
+  { name = "ODC-By 1.0 (FineWeb-2)", url = "https://opendatacommons.org/licenses/by/1-0/", share_alike = false },
+]
+sources = [
+  { name = "Mon's syllables in FineWeb-2's text (revision af9c133), as build-syllables lists them", url = "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2", lock = "predict/mnw", input = "wordbreak/mnw.txt" },
+]
+
+[prediction.wordbreak.ksw]
+licenses = [
+  { name = "ODC-By 1.0 (FineWeb-2)", url = "https://opendatacommons.org/licenses/by/1-0/", share_alike = false },
+]
+sources = [
+  { name = "Sgaw Karen's syllables in FineWeb-2's text (revision af9c133), as build-syllables lists them", url = "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2", lock = "predict/ksw", input = "wordbreak/ksw.txt" },
+]
+
+[prediction.wordbreak.blk]
+licenses = [
+  { name = "ODC-By 1.0 (FineWeb-2)", url = "https://opendatacommons.org/licenses/by/1-0/", share_alike = false },
+]
+sources = [
+  { name = "Pa'O's syllables in FineWeb-2's text (revision af9c133), as build-syllables lists them", url = "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2", lock = "predict/blk", input = "wordbreak/blk.txt" },
+]
+
+[prediction.wordbreak.rki]
+licenses = [
+  { name = "CC BY-SA 4.0 (Wikipedia)", url = "https://creativecommons.org/licenses/by-sa/4.0/", share_alike = true },
+]
+sources = [
+  { name = "Arakanese's syllables in its Wikipedia's text (the CirrusSearch dump of 2026-11-08), as build-syllables lists them", url = "https://dumps.wikimedia.org/other/cirrus_search_index/20261108/", lock = "predict/rki", input = "wordbreak/rki.txt" },
+]
+
+[prediction.wordbreak.kjp]
+licenses = [
+  { name = "CC BY-SA 4.0 (Wikipedia)", url = "https://creativecommons.org/licenses/by-sa/4.0/", share_alike = true },
+]
+sources = [
+  { name = "Eastern Pwo Karen's syllables in its Wikimedia Incubator test wiki's text (the CirrusSearch dump of 2026-11-08), as build-syllables lists them", url = "https://dumps.wikimedia.org/other/cirrus_search_index/20261108/", lock = "predict/kjp", input = "wordbreak/kjp.txt" },
+]
+
+# Wikipedia text of twelve South Asian languages, as the Dakshina dataset
+# gives it (scripts/fetch-dakshina.sh): the whole corpus of Gujarati,
+# Kannada, Malayalam, Punjabi, Sindhi, Sinhala, Tamil, Telugu and Urdu,
+# and half of Hindi's, Bengali's and Marathi's beside Tatoeba's; with its
+# romanization lexicons, Hinglish's (hi-Latn: Hindi's corpora respelled in
+# Latin letters, scripts/build-hinglish.py). A pack names the corpora
+# sources.lock records its model was built from, with their licences:
+# Tatoeba's ([prediction]), this, or both.
+[prediction.dakshina]
+license = { name = "CC BY-SA 4.0 (the Dakshina dataset)", url = "https://creativecommons.org/licenses/by-sa/4.0/", share_alike = true }
+source  = { name = "The Dakshina dataset v1.0 (Google Research): Wikipedia text", url = "https://github.com/google-research-datasets/dakshina" }
+
+# The wikis' own text (scripts/fetch-wikipedia.sh: their CirrusSearch
+# dumps, plain text, pinned by sha256): the whole corpus of the languages
+# that script names, the Wikimedia Incubator's test wikis among them
+# (Gondi's, Khowar's, Montenegrin's, fourteen small ones' from Rinconada
+# Bikol's to Abron's, Vai's, and Magahi's beside its FineWeb-2 text).
+[prediction.wikipedia]
+license = { name = "CC BY-SA 4.0 (Wikipedia)", url = "https://creativecommons.org/licenses/by-sa/4.0/", share_alike = true }
+source  = { name = "Wikipedia and the Wikimedia Incubator's test wikis, their CirrusSearch dumps of 2026-11-08", url = "https://dumps.wikimedia.org/other/cirrus_search_index/20261108/" }
+
+# FineWeb-2's web text (scripts/fetch-fineweb.sh: its parquet files at one
+# revision, pinned by sha256; scripts/fineweb-text.py keeps the documents
+# that read as their language): the whole corpus of the languages, and
+# the second scripts of languages, with no Wikipedia of their own that
+# script names, and Assamese's and every other Tatoeba language's but
+# English's (German, Spanish, French… Ossetian, Thai) beside their
+# Tatoeba sentences. ODC-By asks
+# that what is made from it say so: each such pack names it, and
+# NOTICES.md.
+[prediction.fineweb]
+license = { name = "ODC-By 1.0 (FineWeb-2)", url = "https://opendatacommons.org/licenses/by/1-0/", share_alike = false }
+source  = { name = "FineWeb-2 (Hugging Face): web text from Common Crawl, revision af9c133", url = "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2" }
+
+# FineWeb's English web text (FineWeb-2's English predecessor; the same
+# scripts, its 10-billion-token sample at one revision): English's,
+# beside its Tatoeba sentences. ODC-By too.
+[prediction.fineweb_v1]
+license = { name = "ODC-By 1.0 (FineWeb)", url = "https://opendatacommons.org/licenses/by/1-0/", share_alike = false }
+source  = { name = "FineWeb (Hugging Face): English web text from Common Crawl, revision 9bb295d", url = "https://huggingface.co/datasets/HuggingFaceFW/fineweb" }
+
+# MADLAD-400's web text (scripts/fetch-madlad.sh: its files at one
+# revision, pinned by sha256; scripts/fineweb-text.py keeps the documents
+# that read as their language): the whole corpus of Garhwali and
+# Rajasthani, Krio, Tandroy-Mahafaly Malagasy, Hawu, Kituba and Ayacucho
+# Quechua. Its card releases it under CC BY 4.0 (its metadata says
+# ODC-By); either asks that what is made from it say so.
+[prediction.madlad]
+license = { name = "CC BY 4.0 (MADLAD-400)", url = "https://creativecommons.org/licenses/by/4.0/", share_alike = false }
+source  = { name = "MADLAD-400 (Google; allenai/MADLAD-400 at Hugging Face): web text from Common Crawl, revision 9d886a7", url = "https://huggingface.co/datasets/allenai/MADLAD-400" }
+
+# The African Storybook's stories (scripts/fetch-storybooks.sh: the Global
+# African Storybook Project's asp-raw-db archive at one commit, pinned by
+# sha256; scripts/storybook-text.py reads the CC BY ones): the whole
+# corpus of Masaaba and Turkana. Each story is CC BY 3.0 or 4.0, its
+# author and illustrator named in its file there; NOTICES.md says so.
+[prediction.storybooks]
+license = { name = "CC BY 4.0 (the African Storybook's stories, each CC BY 3.0 or 4.0)", url = "https://creativecommons.org/licenses/by/4.0/", share_alike = false }
+source  = { name = "The African Storybook (africanstorybook.org, Saide): its stories as the Global African Storybook Project's asp-raw-db keeps them, commit 096a27f", url = "https://github.com/global-asp/asp-raw-db" }
+
+# StoryWeaver's stories (scripts/fetch-storyweaver.sh: the stories named
+# in scripts/storyweaver-stories.tsv, each pinned by the sha256 of its
+# text, read through the site's reader with an account;
+# scripts/storyweaver-text.py reads them): the whole corpus of the
+# languages in the Makefile's STORYWEAVER_LANGS. Each story is CC BY 4.0,
+# its author, translator, illustrator and publisher named on its page
+# there; NOTICES.md says so.
+[prediction.storyweaver]
+license = { name = "CC BY 4.0 (StoryWeaver's stories)", url = "https://creativecommons.org/licenses/by/4.0/", share_alike = false }
+source  = { name = "StoryWeaver (storyweaver.org.in, Pratham Books): its stories, those scripts/storyweaver-stories.tsv names", url = "https://storyweaver.org.in/" }
+
+# SMOL's translations (scripts/fetch-smol.sh: google/smol's files at one
+# revision, pinned by sha256; scripts/smol-text.py reads them): the whole
+# corpus of the languages in the Makefile's SMOL_LANGS. Professional
+# translations of English text, released by Google Research under
+# CC BY 4.0, which asks that what is made from them say so.
+[prediction.smol]
+license = { name = "CC BY 4.0 (SMOL)", url = "https://creativecommons.org/licenses/by/4.0/", share_alike = false }
+source  = { name = "SMOL (Google Research; google/smol at Hugging Face): professional translations, SmolDoc and SmolSent, revision fdaff3a", url = "https://huggingface.co/datasets/google/smol" }
+
+# GlotCC's web text (scripts/fetch-glotcc.sh: its files at one revision,
+# pinned by sha256; scripts/fineweb-text.py keeps the documents that read
+# as their language): Newari's news, beside its wiki's text, and Nigerian
+# Pidgin's, beside FineWeb-2's (the sentences it lacks). Its card
+# licenses its packaging, metadata and annotations CC0 1.0, the text
+# being under Common Crawl's Terms of Use; the packs name it all the same.
+[prediction.glotcc]
+license = { name = "CC0 1.0 (GlotCC's packaging; the text under Common Crawl's Terms of Use)", url = "https://creativecommons.org/publicdomain/zero/1.0/", share_alike = false }
+source  = { name = "GlotCC v1.0 (cis-lmu/GlotCC-V1 at Hugging Face): web text from Common Crawl, revision 9ad140b", url = "https://huggingface.co/datasets/cis-lmu/GlotCC-V1" }
+
+# eBible.org's Bibles (scripts/fetch-ebible.sh: each translation's verses
+# pinned by sha256; scripts/ebible-text.py cuts them into sentences): the
+# whole corpus of the languages that script names, and Gamo's beside its
+# web text. Each is under its own copyright and CC BY-SA 4.0, as its about
+# page says, which asks that what is made from it name its holders and its
+# source and be shared alike, but Gamo's New Testament, CC BY 4.0, which
+# asks the first two (a Bible's own `license`): each pack names its Bibles,
+# below, and NOTICES.md what was done to them.
+[prediction.ebible]
+license = { name = "CC BY-SA 4.0 (each Bible's)", url = "https://creativecommons.org/licenses/by-sa/4.0/", share_alike = true }
+
+[prediction.ebible.bibles]
+gax = { name = "Kitaaba Woyyuu, the Bible in Oromo, Borana-Arsi-Guji: copyright © 2025 The Word for the World International (contributor: Bible Society of Ethiopia), from eBible.org", url = "https://ebible.org/find/details.php?id=gax" }
+gmv = [
+  { name = "Geeshsha Mexaafa, the Bible in Gamo, in Latin letters: copyright © 2024 The Word for the World International, from eBible.org", url = "https://ebible.org/find/details.php?id=gmvl" },
+  { name = "Gamo Geesha Maxxafa New Testament, the New Testament in Gamo: copyright © 2017 The Word for the World International (contributor: The Word for the World Ethiopia), from eBible.org", url = "https://ebible.org/find/details.php?id=gmvggm", license = { name = "CC BY 4.0 (Gamo Geesha Maxxafa New Testament)", url = "https://creativecommons.org/licenses/by/4.0/", share_alike = false } },
+]
+mkw = { name = "Mambu ya Nzambi, the Bible in Kituba of the Congo Republic: copyright © 2025 Wycliffe Bible Translators, Inc. (contributor: Wycliffe USA), from eBible.org", url = "https://ebible.org/find/details.php?id=mkw" }
+yaf = { name = "Yaka NT, the New Testament in Yaka of the Democratic Republic of the Congo: copyright © 2022 The Seed Company in coordination with Forum Communautaire des Traducteurs de la Bible et Alphabétisation, from eBible.org", url = "https://ebible.org/find/details.php?id=yaf" }
+
+# Transliteration tables (translit/<lang>.txt, osk_data::translit): how the
+# Latin letters typed for a language become its script, written for this
+# repository. Each joins the pack of its language, beside the layout that
+# types through it (layouts/<lang>-abc.json, [layouts.packs]).
+[translit]
+license = { name = "MIT (the transliteration tables)", url = "https://opensource.org/license/mit", share_alike = false }
+source  = { name = "ki-osk-lang-content's transliteration tables", url = "https://github.com/jjtc/ki-osk-lang-content/tree/main/translit" }
+
+# The tables made from a Keyman keyboard's rules, what each syllable is
+# typed as (scripts/build-keyman-composers.py), and the keyboard's licence
+# and source in place of the above: Vai's and Nuosu's.
+[translit.added.vai]
+licenses = [
+  { name = "MIT (Keyman's athinkra_vai, Athinkra)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/athinkra/athinkra_vai/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Vai keyboard (athinkra_vai 1.3): its rules, what each syllable is typed as", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/athinkra/athinkra_vai" },
+]
+
+[translit.added.ii]
+licenses = [
+  { name = "MIT (Keyman's sil_yi, SIL International)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_yi/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Yi keyboard (sil_yi 1.3.1): its rules, what each syllable is typed as", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_yi" },
+]
+
+# The tables whose costs `make fit-translit` fitted to how people
+# romanized a dataset's words, and that dataset: their packs name it for
+# that too. Dakshina's training words (Gujarati's and Kannada's tables
+# stayed as written); Aksharantar's words romanized by hand and
+# Wikidata's names (Assamese's, Nepali's and Odia's stayed as written;
+# Meitei's in the Bengali script on its Meetei Mayek words respelled,
+# make aksharantar-respelled).
+[[translit.fitted]]
+license = { name = "CC BY-SA 4.0 (the Dakshina dataset)", url = "https://creativecommons.org/licenses/by-sa/4.0/", share_alike = true }
+source  = { name = "The Dakshina dataset v1.0 (Google Research): romanization lexicons, the transliteration table's costs fitted to them", url = "https://github.com/google-research-datasets/dakshina" }
+langs   = ["bn", "hi", "ml", "mr", "pa", "sd", "si", "ta", "te", "ur"]
+
+[[translit.fitted]]
+license = { name = "CC BY (Aksharantar's manually collected data)", url = "https://huggingface.co/datasets/ai4bharat/Aksharantar#licensing-information", share_alike = false }
+source  = { name = "The Aksharantar dataset (AI4Bharat): words romanized by hand and Wikidata's names, the transliteration table's costs fitted to them", url = "https://huggingface.co/datasets/ai4bharat/Aksharantar" }
+langs   = ["brx", "doi", "kok", "ks", "mai", "mni", "mni-Beng", "sa"]
+
+# The tables of languages neither dataset has, fitted to Dakshina's
+# romanizations of the words they share with Hindi, Urdu, Kannada,
+# Telugu, Marathi or Bengali (make fit-translit's FIT_BORROWED; Sindhi's
+# in Devanagari, Bagri's, Mandeali's, Surjapuri's and Bishnupriya's
+# stayed as written, Gondi's at Telugu's fitted costs, Angika's at
+# Hindi's). Named, and no
+# licence added: the tables hold the numbers learned, none of the
+# dataset's words, and Chhattisgarhi's, Brahui's, Garhwali's and
+# Rajasthani's packs are not otherwise share-alike.
+[[translit.fitted]]
+source  = { name = "The Dakshina dataset v1.0 (Google Research): romanization lexicons of Hindi, Urdu, Kannada, Telugu, Marathi or Bengali, the transliteration table's costs fitted to the words they share with this language", url = "https://github.com/google-research-datasets/dakshina" }
+langs   = ["ahr", "anp", "awa", "bfy", "bgq", "bho", "bns", "bpy", "brh", "dty", "gbm", "hlb", "hne", "kfq", "kfy", "khw", "kru", "mag", "mjl", "new", "noe", "pnb", "raj", "rkt", "sjp", "skr", "tcy", "wsg"]
+
+# The English words a language with a table writes in its script, which
+# people type as English spells them (translit/<lang>.english.txt, `make
+# english-assets`): how CMUdict says each word, spelled in Latin letters as
+# the language's sounds are typed and read by its table, kept where its
+# lexicon has the reading. Each joins its language's pack beside the
+# table, where the lexicon's licence already is.
+[translit.english]
+license = { name = "BSD-2-Clause-style notice (CMUdict)", url = "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/LICENSE", share_alike = false }
+source  = { name = "The CMU Pronouncing Dictionary (cmusphinx/cmudict at 74790861f652): how English says its words, spelled and read by the language's transliteration table", url = "https://github.com/cmusphinx/cmudict" }
+
+# Keyboard layouts (layouts/<id>.json): the keys of each, and what each
+# types. The national ones are read from xkeyboard-config's keymaps
+# through libxkbcommon (scripts/build-layout.py, build-national-grid.py,
+# relabel-layout.py, relabel-national.py); the keyboard uploads the same
+# keymap, named in a layout's `xkb_layout`. A language's layouts join its
+# pack, which then carries this licence and source besides its own; the
+# emoji picker's layout is the emoji pack's, from Unicode's data.
+[layouts]
+license = { name = "MIT/X11-style notices (xkeyboard-config)", url = "https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/blob/master/COPYING", share_alike = false }
+source  = { name = "xkeyboard-config, read through libxkbcommon", url = "https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config" }
+
+# Which pack each language's layouts join: its prediction pack, an input
+# method's pack listed below, or a pack of its layouts alone, named in
+# [layouts.names]. make-packs refuses a layout no pack takes.
+[layouts.packs]
+aa      = ["aa"]
+ab      = ["ab"]
+abr     = ["abr"]
+abs     = ["abs"]
+ace     = ["ace"]
+acf     = ["acf"]
+ach     = ["ach"]
+ada     = ["ada"]
+adx     = ["adx"]
+ady     = ["ady"]
+af      = ["af"]
+ahr     = ["ahr", "ahr-abc"]
+ajg     = ["ajg"]
+ak      = ["ak"]
+alz     = ["alz"]
+am      = ["am"]
+ami     = ["ami"]
+an      = ["an"]
+ar      = ["ar"]
+as      = ["as", "as-abc"]
+anp     = ["anp", "anp-abc"]
+anw     = ["anw"]
+ast     = ["ast"]
+av      = ["av"]
+awa     = ["awa", "awa-abc"]
+ay      = ["ay"]
+az      = ["az"]
+azb     = ["azb"]
+ba      = ["ba"]
+bah     = ["bah"]
+bal     = ["bal"]
+ban     = ["ban"]
+bar     = ["bar"]
+bas     = ["bas"]
+bax     = ["bax"]
+bbc     = ["bbc"]
+bbj     = ["bbj"]
+bcc     = ["bcc"]
+bci     = ["bci"]
+bcl     = ["bcl"]
+bcq     = ["bcq-latn"]
+be      = ["be"]
+bem     = ["bem"]
+ber     = ["ber"]
+bew     = ["bew"]
+bft     = ["bft"]
+bfy     = ["bfy", "bfy-abc"]
+bfz     = ["bfz"]
+bg      = ["bg"]
+bgc     = ["bgc"]
+bgn     = ["bgn"]
+bgp     = ["bgp"]
+bgq     = ["bgq", "bgq-abc"]
+bgx     = ["bgx"]
+bgz     = ["bgz"]
+bhb     = ["bhb"]
+bho     = ["bho", "bho-abc"]
+bi      = ["bi"]
+bin     = ["bin"]
+bjj     = ["bjj"]
+bjn     = ["bjn"]
+bku     = ["bku"]
+blk     = ["blk"]
+blt     = ["blt"]
+bm      = ["bm"]
+bmm     = ["bmm"]
+bn      = ["bn", "bn-abc"]
+bns     = ["bns", "bns-abc"]
+bo      = ["bo"]
+bom     = ["bom"]
+bpr     = ["bpr"]
+bpy     = ["bpy", "bpy-abc"]
+bqi     = ["bqi"]
+br      = ["br"]
+brh     = ["brh", "brh-abc"]
+brx     = ["brx", "brx-abc"]
+bs      = ["bs"]
+bss     = ["bss"]
+btm     = ["btm"]
+bto     = ["bto"]
+bts     = ["bts"]
+btx     = ["btx"]
+btz     = ["btz"]
+bud     = ["bud"]
+bug     = ["bug"]
+bum     = ["bum"]
+bxg     = ["bxg"]
+bxk     = ["bxk"]
+bxr     = ["bxr"]
+bzc     = ["bzc"]
+ca      = ["ca"]
+ca-valencia = ["ca-valencia"]
+cbk     = ["cbk"]
+cce     = ["cce"]
+ccp     = ["ccp"]
+cdo     = ["cdo"]
+ce      = ["ce"]
+ceb     = ["ceb"]
+cgg     = ["cgg"]
+ch      = ["ch"]
+cho     = ["cho"]
+chr     = ["chr"]
+chw     = ["chw"]
+cja     = ["cja", "cja-latn"]
+cjk     = ["cjk"]
+cjm     = ["cjm"]
+ckb     = ["ckb"]
+cld     = ["cld"]
+cnh     = ["cnh"]
+cnr     = ["cnr", "cnr-cyrl"]
+co      = ["co"]
+cop     = ["cop"]
+cor     = ["cor"]
+cps     = ["cps"]
+crh     = ["crh"]
+crk     = ["crk"]
+crs     = ["crs"]
+cs      = ["cz"]
+csb     = ["csb"]
+csw     = ["csw"]
+ctg     = ["ctg"]
+cu      = ["cu"]
+cv      = ["cv"]
+cy      = ["cy"]
+cyo     = ["cyo"]
+da      = ["dk"]
+dag     = ["dag"]
+dar     = ["dar"]
+dcc     = ["dcc"]
+de      = ["de"]
+dga     = ["dga"]
+dhd     = ["dhd"]
+dik     = ["dik"]
+diq     = ["diq"]
+dje     = ["dje"]
+dng     = ["dng"]
+dnj     = ["dnj"]
+doi     = ["doi", "doi-abc"]
+drs     = ["drs"]
+dsb     = ["dsb"]
+dtp     = ["dtp"]
+dty     = ["dty", "dty-abc"]
+dv      = ["dv"]
+dyu     = ["dyu"]
+dz      = ["dz"]
+dzg     = ["dzg"]
+ee      = ["ee"]
+efi     = ["efi"]
+egl     = ["egl"]
+el      = ["el", "el-abc"]
+en      = ["gb", "us-intl", "us"]
+eo      = ["eo"]
+es      = ["es"]
+et      = ["et"]
+eu      = ["eu"]
+ewo     = ["ewo"]
+ext     = ["ext"]
+fa      = ["fa", "fa-abc"]
+fan     = ["fan"]
+fat     = ["fat"]
+fay     = ["fay"]
+ff      = ["ff"]
+fi      = ["fi"]
+fil     = ["fil"]
+fj      = ["fj"]
+fo      = ["fo"]
+fon     = ["fon"]
+fr      = ["fr-azerty"]
+fub     = ["fub-latn"]
+fuc     = ["fuc"]
+fur     = ["fur"]
+fy      = ["fy"]
+ga      = ["ga"]
+gag     = ["gag"]
+gax     = ["gax"]
+gay     = ["gay"]
+gbo     = ["gbo"]
+gcr     = ["gcr"]
+gd      = ["gd"]
+gdq     = ["gdq"]
+gju     = ["gju"]
+gl      = ["gl"]
+glk     = ["glk"]
+gmv     = ["gmv"]
+gn      = ["gn"]
+gbm     = ["gbm", "gbm-abc"]
+gcf     = ["gcf"]
+gdx     = ["gdx"]
+gez     = ["gez"]
+gil     = ["gil"]
+gjk     = ["gjk"]
+glv     = ["glv"]
+gog     = ["gog"]
+gor     = ["gor"]
+gpe     = ["gpe"]
+gqr     = ["gqr"]
+grt     = ["grt"]
+grt-Beng = ["grt-beng", "grt-beng-abc"]
+gsw     = ["gsw"]
+gu      = ["gu", "gu-abc"]
+guc     = ["guc"]
+gur     = ["gur"]
+gux     = ["gux"]
+guz     = ["guz"]
+gvl     = ["gvl"]
+gwc     = ["gwc"]
+gya     = ["gya"]
+gyn     = ["gyn"]
+ha      = ["ha"]
+hac     = ["hac"]
+hae     = ["hae"]
+hak     = ["hak"]
+haq     = ["haq"]
+haw     = ["haw"]
+hay     = ["hay"]
+haz     = ["haz"]
+hdy     = ["hdy"]
+he      = ["he"]
+hea     = ["hea"]
+heh     = ["heh"]
+hi      = ["hi", "hi-abc"]
+hi-Latn = ["hi-latn"]
+hif     = ["hif"]
+hil     = ["hil"]
+hlb     = ["hlb", "hlb-abc"]
+hnd     = ["hnd"]
+hne     = ["hne", "hne-abc"]
+hni     = ["hni"]
+hnn     = ["hnn"]
+hno     = ["hno"]
+ho      = ["ho"]
+hoj     = ["hoj"]
+hr      = ["hr"]
+hrx     = ["hrx"]
+hsb     = ["hsb"]
+ht      = ["ht"]
+hu      = ["hu"]
+hvn     = ["hvn"]
+hwc     = ["hwc"]
+hy      = ["hy", "hy-abc"]
+ia      = ["ia"]
+iba     = ["iba"]
+ibb     = ["ibb"]
+id      = ["id"]
+ig      = ["ig"]
+igb     = ["igb"]
+igl     = ["igl"]
+ii      = ["ii"]
+ijc     = ["ijc"]
+ilo     = ["ilo"]
+inh     = ["inh"]
+is      = ["is"]
+iso     = ["iso"]
+it      = ["it"]
+itv     = ["itv"]
+iu      = ["iu"]
+ium     = ["ium"]
+ja      = ["jp-romaji"]
+jam     = ["jam"]
+jax     = ["jax"]
+jbo     = ["jbo"]
+jv      = ["jv"]
+ka      = ["ka"]
+kaa     = ["kaa"]
+kab     = ["kab"]
+kac     = ["kac"]
+kam     = ["kam"]
+kao     = ["kao"]
+kbd     = ["kbd"]
+kbp     = ["kbp"]
+kbr     = ["kbr"]
+kde     = ["kde"]
+kea     = ["kea"]
+kek     = ["kek"]
+kfq     = ["kfq", "kfq-abc"]
+kfr     = ["kfr"]
+kfy     = ["kfy", "kfy-abc"]
+kg      = ["kg"]
+kge     = ["kge"]
+kha     = ["kha"]
+khb     = ["khb"]
+khg     = ["khg"]
+khw     = ["khw", "khw-abc"]
+ki      = ["ki"]
+kiu     = ["kiu"]
+kj      = ["kj"]
+kjg     = ["kjg"]
+kjp     = ["kjp"]
+kk      = ["kk"]
+kl      = ["kl"]
+km      = ["km"]
+kmb     = ["kmb"]
+kmz     = ["kmz"]
+kn      = ["kn", "kn-abc"]
+knc     = ["knc"]
+kne     = ["kne"]
+knn     = ["knn"]
+ko      = ["kr-2set"]
+koi     = ["koi"]
+kok     = ["kok", "kok-abc"]
+koo     = ["koo"]
+kpv     = ["kpv"]
+krc     = ["krc"]
+kri     = ["kri"]
+krj     = ["krj"]
+krl     = ["krl"]
+kru     = ["kru", "kru-abc"]
+ks      = ["ks", "ks-abc"]
+ksh     = ["ksh"]
+ksw     = ["ksw"]
+ktb     = ["ktb"]
+ktu     = ["ktu"]
+ku      = ["ku"]
+kum     = ["kum"]
+kvx     = ["kvx"]
+kwy     = ["kwy"]
+kxm     = ["kxm"]
+kxu     = ["kxu"]
+ky      = ["ky"]
+kyu     = ["kyu"]
+la      = ["la"]
+lad     = ["lad"]
+laj     = ["laj"]
+las     = ["las"]
+lb      = ["lb"]
+lbe     = ["lbe"]
+led     = ["led"]
+lep     = ["lep"]
+lew     = ["lew"]
+lez     = ["lez"]
+lg      = ["lg"]
+lgg     = ["lgg"]
+lhu     = ["lhu"]
+li      = ["li"]
+lif     = ["lif"]
+lij     = ["lij"]
+lis     = ["lis"]
+liv     = ["liv"]
+ljp     = ["ljp"]
+lki     = ["lki"]
+lkt     = ["lkt"]
+lld     = ["lld"]
+lmn     = ["lmn"]
+lmo     = ["lmo"]
+ln      = ["ln"]
+lo      = ["lo", "lo-abc"]
+lon     = ["lon"]
+lrc     = ["lrc"]
+lrl     = ["lrl"]
+lt      = ["lt"]
+ltg     = ["ltg"]
+lu      = ["lu"]
+lua     = ["lua"]
+luo     = ["luo"]
+lus     = ["lus"]
+luz     = ["luz"]
+lv      = ["lv"]
+mad     = ["mad"]
+mag     = ["mag", "mag-abc"]
+mai     = ["mai", "mai-abc"]
+mak     = ["mak"]
+mas     = ["mas"]
+max     = ["max"]
+mcn     = ["mcn"]
+mde     = ["mde"]
+mdf     = ["mdf"]
+mdh     = ["mdh"]
+mdr     = ["mdr"]
+mel     = ["mel"]
+men     = ["men"]
+meo     = ["meo"]
+mer     = ["mer"]
+mfa     = ["mfa"]
+mfb     = ["mfb"]
+mfp     = ["mfp"]
+mfq     = ["mfq"]
+mg      = ["mg"]
+mgh     = ["mgh"]
+mhr     = ["mhr"]
+mhy     = ["mhy"]
+mi      = ["mi"]
+min     = ["min"]
+mjl     = ["mjl", "mjl-abc"]
+mk      = ["mk"]
+mki     = ["mki"]
+mkw     = ["mkw"]
+ml      = ["ml", "ml-abc"]
+mmr     = ["mmr"]
+mn      = ["mn", "mn-abc"]
+mnb     = ["mnb"]
+mni     = ["mni", "mni-abc"]
+mni-Beng = ["mni-beng", "mni-beng-abc"]
+mnk     = ["mnk"]
+mnp     = ["mnp"]
+mnw     = ["mnw"]
+mog     = ["mog"]
+mos     = ["mos"]
+mpg     = ["mpg"]
+mqj     = ["mqj"]
+mqy     = ["mqy"]
+mr      = ["mr", "mr-abc"]
+mrj     = ["mrj"]
+mrw     = ["mrw"]
+ms      = ["ms"]
+msi     = ["msi"]
+mt      = ["mt"]
+mtq     = ["mtq"]
+mtr     = ["mtr"]
+mua     = ["mua"]
+mui     = ["mui"]
+mup     = ["mup"]
+mvp     = ["mvp"]
+mvy     = ["mvy"]
+mwm     = ["mwm"]
+mww     = ["mww"]
+my      = ["my"]
+myv     = ["myv"]
+myx     = ["myx"]
+mzn     = ["mzn"]
+nah     = ["nah"]
+nan     = ["nan"]
+nap     = ["nap"]
+nau     = ["nau"]
+nd      = ["nd"]
+ndc     = ["ndc"]
+nds     = ["nds"]
+ne      = ["ne", "ne-abc"]
+new     = ["new", "new-abc"]
+ng      = ["ng"]
+ngl     = ["ngl"]
+nia     = ["nia"]
+nij     = ["nij"]
+niq     = ["niq"]
+niu     = ["niu"]
+nl      = ["nl"]
+nn      = ["nn"]
+nnb     = ["nnb"]
+no      = ["no"]
+nod     = ["nod", "nod-thai"]
+noe     = ["noe", "noe-abc"]
+nr      = ["nr"]
+nso     = ["nso"]
+nup     = ["nup"]
+nut     = ["nut"]
+nv      = ["nv"]
+ny      = ["ny"]
+nyf     = ["nyf"]
+nym     = ["nym"]
+nyn     = ["nyn"]
+nyo     = ["nyo"]
+nyy     = ["nyy"]
+oc      = ["oc"]
+ojb     = ["ojb"]
+olo     = ["olo"]
+om      = ["om"]
+or      = ["or", "or-abc"]
+os      = ["os"]
+osa     = ["osa"]
+otw     = ["otw"]
+pa      = ["pa", "pa-abc"]
+pag     = ["pag"]
+pam     = ["pam"]
+pap     = ["pap"]
+pcc     = ["pcc"]
+pcd     = ["pcd"]
+pcm     = ["pcm"]
+pfl     = ["pfl"]
+phr     = ["phr"]
+pko     = ["pko"]
+pl      = ["pl"]
+plk     = ["plk"]
+pmf     = ["pmf"]
+pms     = ["pms"]
+pmy     = ["pmy"]
+pnb     = ["pnb", "pnb-abc"]
+pnt     = ["pnt"]
+pov     = ["pov"]
+prk     = ["prk"]
+prs     = ["prs"]
+ps      = ["ps", "ps-abc"]
+pse     = ["pse"]
+psh     = ["psh"]
+psi     = ["psi"]
+pt      = ["pt-br", "pt"]
+quh     = ["quh"]
+quy     = ["quy"]
+qxq     = ["qxq"]
+raj     = ["raj", "raj-abc"]
+qu      = ["qu"]
+quc     = ["quc"]
+qug     = ["qug"]
+quz     = ["quz"]
+rcf     = ["rcf"]
+rej     = ["rej"]
+rhg     = ["rhg"]
+rim     = ["rim"]
+rki     = ["rki"]
+rkt     = ["rkt", "rkt-abc"]
+rm      = ["rm"]
+rmn     = ["rmn"]
+rmy     = ["rmy"]
+rn      = ["rn"]
+ro      = ["ro"]
+ru      = ["ru"]
+rue     = ["rue"]
+rw      = ["rw"]
+sa      = ["sa", "sa-abc"]
+sah     = ["sah"]
+sas     = ["sas"]
+sat     = ["sat", "sat-abc"]
+saz     = ["saz"]
+sba     = ["sba"]
+sc      = ["sc"]
+sck     = ["sck"]
+scl     = ["scl"]
+scn     = ["scn"]
+sco     = ["sco"]
+sd      = ["sd", "sd-abc"]
+sd-Deva = ["sd-deva", "sd-deva-abc"]
+sda     = ["sda"]
+sdc     = ["sdc"]
+sdh     = ["sdh"]
+sef     = ["sef"]
+seh     = ["seh"]
+sg      = ["sg"]
+sgc     = ["sgc"]
+sgj     = ["sgj"]
+sgs     = ["sgs"]
+sgw     = ["sgw"]
+shn     = ["shn"]
+si      = ["si", "si-abc"]
+sid     = ["sid"]
+sjp     = ["sjp", "sjp-abc"]
+sk      = ["sk"]
+skg     = ["skg"]
+skr     = ["skr", "skr-abc"]
+sl      = ["sl"]
+sm      = ["sm"]
+sme     = ["sme"]
+sn      = ["sn"]
+snk     = ["snk"]
+so      = ["so"]
+sop     = ["sop"]
+sou     = ["sou"]
+spp     = ["spp"]
+sq      = ["sq"]
+sr      = ["sr"]
+sr-Latn = ["sr-latn"]
+srn     = ["srn"]
+srr     = ["srr"]
+ss      = ["ss"]
+st      = ["st"]
+stv     = ["stv"]
+sty     = ["sty"]
+su      = ["su"]
+suk     = ["suk"]
+sv      = ["se"]
+sw      = ["sw"]
+swv     = ["swv"]
+sxu     = ["sxu"]
+syl     = ["syl"]
+syl-Sylo = ["syl-sylo"]
+syr     = ["syr"]
+szl     = ["szl"]
+ta      = ["ta", "ta-abc"]
+tab     = ["tab"]
+taj     = ["taj"]
+tbw     = ["tbw"]
+tcy     = ["tcy", "tcy-abc"]
+tdd     = ["tdd"]
+tdx     = ["tdx"]
+te      = ["te", "te-abc"]
+tem     = ["tem"]
+teo     = ["teo"]
+tet     = ["tet"]
+tg      = ["tg"]
+th      = ["th"]
+ti      = ["ti"]
+tiv     = ["tiv"]
+tk      = ["tk"]
+tkl     = ["tkl"]
+tks     = ["tks"]
+tll     = ["tll"]
+tly     = ["tly"]
+tn      = ["tn"]
+to      = ["to"]
+tpi     = ["tpi"]
+tr      = ["tr"]
+trf     = ["trf"]
+trp     = ["trp"]
+trw     = ["trw"]
+ts      = ["ts"]
+tsc     = ["tsc"]
+tsg     = ["tsg"]
+tt      = ["tt"]
+ttj     = ["ttj"]
+tts     = ["tts"]
+tum     = ["tum"]
+tuv     = ["tuv"]
+tvl     = ["tvl"]
+ty      = ["ty"]
+tyv     = ["tyv"]
+tyz     = ["tyz"]
+udm     = ["udm"]
+ug      = ["ug"]
+uk      = ["uk"]
+umb     = ["umb"]
+und-fonipa = ["und-fonipa"]
+unr     = ["unr"]
+ur      = ["ur", "ur-abc"]
+uum     = ["uum"]
+uz      = ["uz"]
+vah     = ["vah"]
+vai     = ["vai"]
+vas     = ["vas", "vas-gujr"]
+ve      = ["ve"]
+vec     = ["vec"]
+vel     = ["vel"]
+vep     = ["vep"]
+vi      = ["vi"]
+vkt     = ["vkt"]
+vls     = ["vls"]
+vmf     = ["vmf"]
+vmw     = ["vmw"]
+vro     = ["vro"]
+wa      = ["wa"]
+wal     = ["wal"]
+war     = ["war"]
+wbr     = ["wbr"]
+wes     = ["wes"]
+wne     = ["wne"]
+wry     = ["wry"]
+wsg     = ["wsg", "wsg-abc"]
+wo      = ["wo"]
+xal     = ["xal"]
+xh      = ["xh"]
+xmf     = ["xmf"]
+xmm     = ["xmm"]
+xnr     = ["xnr"]
+xog     = ["xog"]
+xon     = ["xon"]
+xsr     = ["xsr"]
+yaf     = ["yaf"]
+yao     = ["yao"]
+yi      = ["yi", "yi-abc"]
+ymm     = ["ymm"]
+yo      = ["yo"]
+yrk     = ["yrk"]
+yua     = ["yua"]
+yue     = ["yue-jyutping"]
+za      = ["za"]
+zea     = ["zea"]
+zh-Hans = ["cn-pinyin"]
+zh-Hant = ["tw-zhuyin"]
+zne     = ["zne"]
+zu      = ["zu"]
+zyj     = ["zyj"]
+
+# The languages with layouts and no model yet: each a pack of its layouts.
+[layouts.names]
+aa  = "Afar"
+adx = "Amdo Tibetan"
+anw = "Anaang"
+bah = "Bahamian Creole"
+bal = "Balochi"
+bax = "Bamum"
+bbj = "Ghomala'"
+bcc = "Southern Balochi"
+bcq = "Bench"
+bft = "Balti"
+bfz = "Mahasu Pahari"
+bgc = "Haryanvi"
+bgp = "Eastern Balochi"
+bgx = "Balkan Gagauz Turkish"
+bgz = "Banggai"
+bhb = "Bhili"
+bjj = "Kannauji"
+bku = "Buhid"
+blt = "Tai Dam"
+bmm = "Northern Betsimisaraka Malagasy"
+bom = "Berom"
+bqi = "Bakhtiari"
+btz = "Batak Alas-Kluet"
+bud = "Ntcham"
+bug = "Buginese"
+bxg = "Bangala"
+bxk = "Bukusu"
+bzc = "Southern Betsimisaraka Malagasy"
+ca-valencia = "Valencian"
+cbk = "Chavacano"
+ccp = "Chakma"
+cgg = "Kiga"
+cho = "Choctaw"
+chr = "Cherokee"
+cja = "Western Cham"
+cjk = "Chokwe"
+cjm = "Eastern Cham"
+cld = "Chaldean Neo-Aramaic"
+cps = "Capiznon"
+ctg = "Chittagonian"
+cyo = "Cuyonon"
+dcc = "Dakhini"
+dhd = "Dhundhari"
+drs = "Gedeo"
+dzg = "Dazaga"
+fan = "Fang"
+fay = "Kuhmareyi"
+fub = "Adamawa Fulfulde"
+fuc = "Pulaar"
+gay = "Gayo"
+gbo = "Northern Grebo"
+gdq = "Mehri"
+gdx = "Godwari"
+gez = "Ge'ez"
+gjk = "Kachi Koli"
+gju = "Gujari"
+gog = "Gogo"
+gqr = "Gor"
+gwc = "Kalam Kohistani"
+gya = "Northwest Gbaya"
+gyn = "Guyanese Creole"
+hae = "Eastern Oromo"
+haq = "Ha"
+hay = "Haya"
+haz = "Hazaragi"
+hdy = "Hadiyya"
+hea = "Northern Qiandong Miao"
+hnd = "Southern Hindko"
+hni = "Hani"
+hno = "Northern Hindko"
+hoj = "Harauti"
+igb = "Ebira"
+ijc = "Izon"
+itv = "Itawit"
+jbo = "Lojban"
+kao = "Xaasongaxango"
+kbr = "Kafa"
+kfr = "Kutchi"
+kge = "Komering"
+khb = "Tai Lue"
+khg = "Khams Tibetan"
+kjg = "Khmu"
+kmz = "Khorasani Turkic"
+knn = "Maharashtrian Konkani"
+ko  = "Korean, Hangul input"
+ktb = "Kambaata"
+kvx = "Parkari Koli"
+kxm = "Northern Khmer"
+kxu = "Kui"
+kyu = "Western Kayah"
+las = "Lama"
+led = "Lendu"
+lep = "Lepcha"
+lif = "Limbu"
+lis = "Lisu"
+lki = "Laki"
+lkt = "Lakota"
+lmn = "Lambadi"
+lon = "Malawi Lomwe"
+lrc = "Northern Luri"
+lrl = "Lari"
+luz = "Southern Luri"
+max = "North Moluccan Malay"
+mcn = "Masana"
+mde = "Maba"
+mdh = "Maguindanao"
+mdr = "Mandar"
+mel = "Central Melanau"
+meo = "Kedah Malay"
+mfb = "Bangka Malay"
+mfq = "Moba"
+mhy = "Ma'anyan"
+mki = "Dhatki"
+mmr = "Xong"
+mnb = "Muna"
+mnp = "Northern Min"
+mog = "Mongondow"
+mpg = "Marba"
+mqy = "Manggarai"
+msi = "Sabah Malay"
+mtq = "Muong"
+mtr = "Mewari"
+mua = "Mundang"
+mup = "Malvi"
+mvp = "Duri"
+mvy = "Indus Kohistani"
+mwm = "Sar"
+nau = "Nauruan"
+niq = "Nandi"
+nnb = "Nande"
+nod = "Northern Thai"
+nut = "Nung"
+nv  = "Navajo"
+nym = "Nyamwezi"
+nyo = "Nyoro"
+osa = "Osage"
+pcc = "Bouyei"
+phr = "Pahari-Pothwari"
+pko = "Pokot"
+plk = "Kohistani Shina"
+pmy = "Papuan Malay"
+pov = "Guinea-Bissau Creole"
+prk = "Parauk"
+prs = "Dari"
+pse = "Central Malay"
+psh = "Southwestern Pashayi"
+psi = "Southeastern Pashayi"
+qxq = "Qashqai"
+rej = "Rejang"
+rhg = "Rohingya"
+rim = "Nyaturu"
+saz = "Saurashtra"
+sba = "Ngambay"
+sck = "Sadri"
+scl = "Shina"
+sef = "Cebaara Senoufo"
+sgw = "Sebat Bet Gurage"
+snk = "Soninke"
+sou = "Southern Thai"
+srr = "Serer"
+stv = "Silt'e"
+sty = "Siberian Tatar"
+swv = "Shekhawati"
+sxu = "Upper Saxon"
+syl = "Sylheti"
+taj = "Eastern Tamang"
+tbw = "Aborlan Tagbanwa"
+tem = "Temne"
+tks = "Takestani"
+trf = "Trinidadian Creole"
+trw = "Torwali"
+tts = "Isan"
+tyz = "Tày"
+und-fonipa = "International Phonetic Alphabet"
+uum = "Urum"
+vah = "Varhadi"
+vas = "Vasavi"
+vkt = "Kutai Malay"
+wbr = "Wagdi"
+wes = "Cameroon Pidgin"
+wne = "Wanetsi"
+wry = "Merwari"
+xog = "Soga"
+xsr = "Sherpa"
+ymm = "Maay"
+zyj = "Youjiang Zhuang"
+
+# The layouts made from another source than xkeyboard-config, and the
+# licence and source each adds to its pack: Sgaw Karen's, from Keyman's
+# sil_sgaw_karen, Northwestern Ojibwe's, from Keyman's fv_ojibwa, the
+# thirteen of a script of their own from Keyman's, Chakma's to Osage's,
+# and six more from Keyman's at a later commit, Gorani's to Northern
+# Thai's in Tai Tham and Sylheti's in Syloti Nagri, and the IPA's, SIL's
+# sil_ipa on the US keys
+# (scripts/build-keyman-layouts.py), and Vai's and
+# Nuosu's, the Latin letters Keyman's athinkra_vai and sil_yi type their
+# syllables with (scripts/build-keyman-composers.py); and the fifty-seven
+# whose letters are CLDR's exemplar characters
+# (scripts/build-exemplar-layouts.py): thirty-two in Latin letters, Afar's
+# to Zarma's and Adamawa Fulfulde's and Bench's, and twenty-five on the
+# Arabic script's, Devanagari's and Bengali's keys, Balti's to Sylheti's;
+# and Southern Balochi's, made from Balochi's, and Dari's, Persian's keys
+# with the letters CLDR's Dari adds.
+[layouts.added.ksw]
+licenses = [
+  { name = "MIT (Keyman's sil_sgaw_karen, SIL Global)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_sgaw_karen/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Sgaw Karen keyboard (sil_sgaw_karen 1.1.3), its touch layout", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_sgaw_karen" },
+]
+
+[layouts.added.ojb]
+licenses = [
+  { name = "MIT (Keyman's fv_ojibwa, FirstVoices, SIL Global, First Peoples' Cultural Foundation)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/fv/fv_ojibwa/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Ojibwe syllabics keyboard (fv_ojibwa 10.1.1), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/fv/fv_ojibwa" },
+]
+
+[layouts.added.ccp]
+licenses = [
+  { name = "MIT (Keyman's easy_chakma, Bivuti Chakma)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/e/easy_chakma/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Chakma keyboard (easy_chakma 2.0.1), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/e/easy_chakma" },
+]
+
+[layouts.added.rhg]
+licenses = [
+  { name = "MIT (Keyman's hanifi_rohingya, SIL International)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/h/hanifi_rohingya/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Hanifi Rohingya keyboard (hanifi_rohingya 1.0), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/h/hanifi_rohingya" },
+]
+
+[layouts.added.blt]
+licenses = [
+  { name = "MIT (Keyman's sil_tai_dam, SIL International)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_tai_dam/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Tai Dam keyboard (sil_tai_dam 2.3), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_tai_dam" },
+]
+
+[layouts.added.kyu]
+licenses = [
+  { name = "MIT (Keyman's sil_kayah_kali, SIL Global)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_kayah_kali/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Kayah Li keyboard (sil_kayah_kali 1.3.1), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_kayah_kali" },
+]
+
+[layouts.added.lis]
+licenses = [
+  { name = "MIT (Keyman's sil_lisu_standard, SIL Global)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_lisu_standard/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Lisu keyboard (sil_lisu_standard 1.1.1), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_lisu_standard" },
+]
+
+[layouts.added.lep]
+licenses = [
+  { name = "MIT (Keyman's sil_lepcha, SIL Global)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_lepcha/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Lepcha keyboard (sil_lepcha 1.1.1), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_lepcha" },
+]
+
+[layouts.added.kjg]
+licenses = [
+  { name = "MIT (Keyman's sil_kmhmu, SIL International)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_kmhmu/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Khmu (Lao script) keyboard (sil_kmhmu 1.8), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_kmhmu" },
+]
+
+[layouts.added.saz]
+licenses = [
+  { name = "MIT (Keyman's saurashtra_inscript, SIL International)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/s/saurashtra_inscript/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Saurashtra keyboard (saurashtra_inscript 1.0), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/s/saurashtra_inscript" },
+]
+
+[layouts.added.bax]
+licenses = [
+  { name = "MIT (Keyman's bamum, SIL International)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/b/bamum/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Bamum keyboard (bamum 1.0), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/b/bamum" },
+]
+
+[layouts.added.cjm]
+licenses = [
+  { name = "MIT (Keyman's sil_cham_phonetic, SIL Global)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_cham_phonetic/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Cham keyboard (sil_cham_phonetic 1.3), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_cham_phonetic" },
+]
+
+[layouts.added.tdd]
+licenses = [
+  { name = "MIT (Keyman's tainua, Sai Ai Wong)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/t/tainua/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Tai Le keyboard (tainua 1.0.5), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/t/tainua" },
+]
+
+[layouts.added.khb]
+licenses = [
+  { name = "MIT (Keyman's ntl_onekey, SIL International)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/n/ntl_onekey/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's New Tai Lue keyboard (ntl_onekey 1.4), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/n/ntl_onekey" },
+]
+
+[layouts.added.osa]
+licenses = [
+  { name = "MIT (Keyman's osage_nation, Osage Nation)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/o/osage_nation/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Osage keyboard (osage_nation 1.2.4), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/o/osage_nation" },
+]
+
+[layouts.added.hac]
+licenses = [
+  { name = "MIT (Keyman's horami, SIL Global)", url = "https://github.com/keymanapp/keyboards/blob/c9a2da84df94cc0acb5b0a684615e5e91ca95a0a/release/h/horami/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Gorani keyboard (horami 2.0.2), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/c9a2da84df94cc0acb5b0a684615e5e91ca95a0a/release/h/horami" },
+]
+
+[layouts.added.psi]
+licenses = [
+  { name = "MIT (Keyman's pashai, SIL Global)", url = "https://github.com/keymanapp/keyboards/blob/c9a2da84df94cc0acb5b0a684615e5e91ca95a0a/release/p/pashai/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Southeast Pashai keyboard (pashai 1.1.1), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/c9a2da84df94cc0acb5b0a684615e5e91ca95a0a/release/p/pashai" },
+]
+
+[layouts.added.hnd]
+licenses = [
+  { name = "MIT (Keyman's rac_hindko, Rehmat Aziz Chitrali)", url = "https://github.com/keymanapp/keyboards/blob/c9a2da84df94cc0acb5b0a684615e5e91ca95a0a/release/rac/rac_hindko/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Southern Hindko keyboard (rac_hindko 1.0.1), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/c9a2da84df94cc0acb5b0a684615e5e91ca95a0a/release/rac/rac_hindko" },
+]
+
+[layouts.added.cld]
+licenses = [
+  { name = "MIT (Keyman's east_syriac_qwerty, Esho Marcus)", url = "https://github.com/keymanapp/keyboards/blob/c9a2da84df94cc0acb5b0a684615e5e91ca95a0a/release/e/east_syriac_qwerty/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's East Syriac keyboard (east_syriac_qwerty 2.0), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/c9a2da84df94cc0acb5b0a684615e5e91ca95a0a/release/e/east_syriac_qwerty" },
+]
+
+[layouts.added.nod]
+licenses = [
+  { name = "MIT (Keyman's tai_lanna_thai, Jayasiri Jayasāro Bhikkhu)", url = "https://github.com/keymanapp/keyboards/blob/c9a2da84df94cc0acb5b0a684615e5e91ca95a0a/experimental/t/tai_lanna_thai/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Tham Lanna keyboard (tai_lanna_thai 1.1, experimental), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/c9a2da84df94cc0acb5b0a684615e5e91ca95a0a/experimental/t/tai_lanna_thai" },
+]
+
+[layouts.added.syl-sylo]
+licenses = [
+  { name = "MIT (Keyman's sylheti_nagri, Sylheti Translation And Research)", url = "https://github.com/keymanapp/keyboards/blob/c9a2da84df94cc0acb5b0a684615e5e91ca95a0a/release/s/sylheti_nagri/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Sylheti keyboard in Syloti Nagri (sylheti_nagri 1.1.1), its touch layout and rules", url = "https://github.com/keymanapp/keyboards/tree/c9a2da84df94cc0acb5b0a684615e5e91ca95a0a/release/s/sylheti_nagri" },
+]
+
+[layouts.added.und-fonipa]
+licenses = [
+  { name = "MIT (Keyman's sil_ipa, SIL Global)", url = "https://github.com/keymanapp/keyboards/blob/c9a2da84df94cc0acb5b0a684615e5e91ca95a0a/release/sil/sil_ipa/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's IPA (SIL) keyboard (sil_ipa), its touch layout", url = "https://github.com/keymanapp/keyboards/tree/c9a2da84df94cc0acb5b0a684615e5e91ca95a0a/release/sil/sil_ipa" },
+]
+
+[layouts.added.vai]
+licenses = [
+  { name = "MIT (Keyman's athinkra_vai, Athinkra)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/athinkra/athinkra_vai/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Vai keyboard (athinkra_vai 1.3), the letters its rules type Vai's syllables with", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/athinkra/athinkra_vai" },
+]
+
+[layouts.added.ii]
+licenses = [
+  { name = "MIT (Keyman's sil_yi, SIL International)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_yi/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Yi keyboard (sil_yi 1.3.1), the letters its rules type Nuosu's syllables with, and its punctuation", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_yi" },
+]
+
+[layouts.added.aa]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Afar (common/main/aa.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/aa.xml" },
+]
+
+[layouts.added.bew]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Betawi (common/main/bew.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/bew.xml" },
+]
+
+[layouts.added.bom]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Berom (exemplars/main/bom.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/bom.xml" },
+]
+
+[layouts.added.cbk]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Chavacano (exemplars/main/cbk.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/cbk.xml" },
+]
+
+[layouts.added.cgg]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Kiga (common/main/cgg.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/cgg.xml" },
+]
+
+[layouts.added.cho]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Choctaw (common/main/cho.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/cho.xml" },
+]
+
+[layouts.added.dje]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Zarma (common/main/dje.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/dje.xml" },
+]
+
+[layouts.added.dzg]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Dazaga (exemplars/main/dzg.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/dzg.xml" },
+]
+
+[layouts.added.fan]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Fang (exemplars/main/fan.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/fan.xml" },
+]
+
+[layouts.added.gqr]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Gor (exemplars/main/gqr.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/gqr.xml" },
+]
+
+[layouts.added.igb]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Ebira (exemplars/main/igb.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/igb.xml" },
+]
+
+[layouts.added.jbo]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Lojban (common/main/jbo.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/jbo.xml" },
+]
+
+[layouts.added.las]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Lama (exemplars/main/las.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/las.xml" },
+]
+
+[layouts.added.led]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Lendu (exemplars/main/led.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/led.xml" },
+]
+
+[layouts.added.lkt]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Lakota (common/main/lkt.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/lkt.xml" },
+]
+
+[layouts.added.mkw]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Kituba (exemplars/main/mkw.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/mkw.xml" },
+]
+
+[layouts.added.mnb]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Muna (exemplars/main/mnb.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/mnb.xml" },
+]
+
+[layouts.added.mua]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Mundang (common/main/mua.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/mua.xml" },
+]
+
+[layouts.added.mvp]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Duri (exemplars/main/mvp.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/mvp.xml" },
+]
+
+[layouts.added.nup]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Nupe (exemplars/main/nup.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/nup.xml" },
+]
+
+[layouts.added.nv]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Navajo (common/main/nv.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/nv.xml" },
+]
+
+[layouts.added.pmy]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Papuan Malay (exemplars/main/pmy.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/pmy.xml" },
+]
+
+[layouts.added.pov]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Guinea-Bissau Creole (exemplars/main/pov.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/pov.xml" },
+]
+
+[layouts.added.sba]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Ngambay (exemplars/main/sba.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/sba.xml" },
+]
+
+[layouts.added.sef]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Cebaara Senoufo (exemplars/main/sef.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/sef.xml" },
+]
+
+[layouts.added.snk]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Soninke (exemplars/main/snk.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/snk.xml" },
+]
+
+[layouts.added.srr]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Serer (exemplars/main/srr.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/srr.xml" },
+]
+
+[layouts.added.tbw]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Aborlan Tagbanwa (exemplars/main/tbw.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/tbw.xml" },
+]
+
+[layouts.added.tem]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Temne (exemplars/main/tem.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/tem.xml" },
+]
+
+[layouts.added.xog]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Soga (common/main/xog.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/xog.xml" },
+]
+
+[layouts.added.fub-latn]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Adamawa Fulfulde in Latin letters (exemplars/main/fub_Latn.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/fub_Latn.xml" },
+]
+
+[layouts.added.bcq-latn]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Bench in Latin letters (exemplars/main/bcq_Latn.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/bcq_Latn.xml" },
+]
+
+[layouts.added.bft]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Balti (exemplars/main/bft.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/bft.xml" },
+]
+
+[layouts.added.gju]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Gujari (exemplars/main/gju.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/gju.xml" },
+]
+
+[layouts.added.mvy]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Indus Kohistani (exemplars/main/mvy.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/mvy.xml" },
+]
+
+[layouts.added.gwc]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Kalam Kohistani (exemplars/main/gwc.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/gwc.xml" },
+]
+
+[layouts.added.hno]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Northern Hindko (exemplars/main/hno.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/hno.xml" },
+]
+
+[layouts.added.phr]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Pahari-Pothwari (exemplars/main/phr.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/phr.xml" },
+]
+
+[layouts.added.scl]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Shina (exemplars/main/scl.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/scl.xml" },
+]
+
+[layouts.added.trw]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Torwali (common/main/trw.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/trw.xml" },
+]
+
+[layouts.added.bal]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Balochi (common/main/bal.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/bal.xml" },
+]
+
+[layouts.added.prs]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Dari (common/main/fa_AF.xml: Persian's, and Pashto's letters among its auxiliary ones), its name دری (common/main/fa.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/fa_AF.xml" },
+]
+
+[layouts.added.bcc]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Balochi (common/main/bal.xml), Southern Balochi's keys made from Balochi's", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/bal.xml" },
+]
+
+[layouts.added.haz]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Hazaragi (exemplars/main/haz.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/haz.xml" },
+]
+
+[layouts.added.mki]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Dhatki (exemplars/main/mki.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/mki.xml" },
+]
+
+[layouts.added.kvx]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Parkari Koli (exemplars/main/kvx.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/kvx.xml" },
+]
+
+[layouts.added.bqi]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Bakhtiari (common/main/bqi.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/bqi.xml" },
+]
+
+[layouts.added.glk]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Gilaki (exemplars/main/glk.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/glk.xml" },
+]
+
+[layouts.added.lrc]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Northern Luri (common/main/lrc.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/lrc.xml" },
+]
+
+[layouts.added.mde]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Maba (exemplars/main/mde.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/mde.xml" },
+]
+
+[layouts.added.bfy]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Bagheli (exemplars/main/bfy.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/bfy.xml" },
+]
+
+[layouts.added.bgq]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Bagri (exemplars/main/bgq.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/bgq.xml" },
+]
+
+[layouts.added.taj]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Eastern Tamang (exemplars/main/taj.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/taj.xml" },
+]
+
+[layouts.added.bgc]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Haryanvi (common/main/bgc.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/bgc.xml" },
+]
+
+[layouts.added.xnr]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Kangri (common/main/xnr.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/xnr.xml" },
+]
+
+[layouts.added.lif]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Limbu (exemplars/main/lif.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/lif.xml" },
+]
+
+[layouts.added.xsr]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Sherpa (exemplars/main/xsr.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/xsr.xml" },
+]
+
+[layouts.added.sgj]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Surgujia (exemplars/main/sgj.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/sgj.xml" },
+]
+
+[layouts.added.syl]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Sylheti (exemplars/main/syl.xml)", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/syl.xml" },
+]
+
+# Sebat Bet Gurage's, Amharic's keys with ʷ and ʸ, which the Ge'ez composer
+# reads as its labialised and palatalised consonants: its letters and its
+# name are those SIL's SLDR lists for it.
+[layouts.added.sgw]
+licenses = [
+  { name = "MIT (SIL's SLDR, SIL International)", url = "https://github.com/silnrsi/sldr/blob/6ce8c0702dc61f395ada7a0dd098d420e59ec07d/LICENSE", share_alike = false },
+]
+sources = [
+  { name = "SIL's Locale Data Repository (SLDR): Sebat Bet Gurage's exemplar characters and name (sldr/s/sgw.xml)", url = "https://github.com/silnrsi/sldr/blob/6ce8c0702dc61f395ada7a0dd098d420e59ec07d/sldr/s/sgw.xml" },
+]
+
+[layouts.added.plk]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Shina (exemplars/main/scl.xml), Kohistani Shina's keys made from Shina's", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/exemplars/main/scl.xml" },
+]
+
+[layouts.added.bgp]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "CLDR 49's exemplar characters for Balochi (common/main/bal.xml), Eastern Balochi's keys made from Balochi's", url = "https://github.com/unicode-org/cldr/blob/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/main/bal.xml" },
+]
+
+[layouts.added.cja]
+licenses = [
+  { name = "MIT (Keyman's sil_cham_phonetic, SIL Global)", url = "https://github.com/keymanapp/keyboards/blob/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_cham_phonetic/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Cham keyboard (sil_cham_phonetic 1.3), its touch layout and rules: Western Cham's keys in the Cham script made from Eastern Cham's", url = "https://github.com/keymanapp/keyboards/tree/7225701d383cf8317f595bfd73481fcd87524f44/release/sil/sil_cham_phonetic" },
+]
+
+[layouts.added.psh]
+licenses = [
+  { name = "MIT (Keyman's pashai, SIL Global)", url = "https://github.com/keymanapp/keyboards/blob/c9a2da84df94cc0acb5b0a684615e5e91ca95a0a/release/p/pashai/LICENSE.md", share_alike = false },
+]
+sources = [
+  { name = "Keyman's Southeast Pashai keyboard (pashai 1.1.1), its touch layout and rules: Southwestern Pashayi's keys made from Southeastern Pashayi's", url = "https://github.com/keymanapp/keyboards/tree/c9a2da84df94cc0acb5b0a684615e5e91ca95a0a/release/p/pashai" },
+]
+
+# `lock`/`input` name the sources.lock entry and input whose recorded
+# sha256 the manifest carries, so a pack names the exact upstream file it
+# was built from.
+
+# The text rules, written here: what typing a key does to the text before
+# the caret beyond typing it, for every language and for the languages
+# with rules of their own (crates/osk-data/src/rules.rs). MIT, as the code.
+[[pack]]
+id   = "rules"
+name = "Text rules, every language"
+components = [
+  { kind = "rules", path = "rules/all.weir" },
+  { kind = "rules", path = "rules/bo.weir" },
+  { kind = "rules", path = "rules/cs.weir" },
+  { kind = "rules", path = "rules/da.weir" },
+  { kind = "rules", path = "rules/de.weir" },
+  { kind = "rules", path = "rules/dz.weir" },
+  { kind = "rules", path = "rules/fi.weir" },
+  { kind = "rules", path = "rules/fr.weir" },
+  { kind = "rules", path = "rules/is.weir" },
+  { kind = "rules", path = "rules/lt.weir" },
+  { kind = "rules", path = "rules/mk.weir" },
+  { kind = "rules", path = "rules/oc.weir" },
+  { kind = "rules", path = "rules/sk.weir" },
+  { kind = "rules", path = "rules/sv.weir" },
+]
+licenses = [
+  { name = "MIT", url = "https://opensource.org/license/mit", share_alike = false },
+]
+sources = [
+  { name = "ki-osk-lang-content", url = "https://github.com/jjtc/ki-osk-lang-content" },
+]
+
+# The Pinyin syllable inventory (from CC-CEDICT's readings) and the
+# double-Pinyin schemes (the schemes' published key mappings) are tables
+# of facts, written here; see NOTICES.md.
+[[pack]]
+id   = "zh-Hans"
+name = "Chinese (Simplified), Pinyin input"
+components = [
+  { kind = "pinyin", path = "pinyin/cedict.bin" },
+  { kind = "syllables", path = "pinyin/syllables.txt" },
+  { kind = "double-pinyin", path = "pinyin/double-pinyin.json" },
+]
+licenses = [
+  { name = "CC BY-SA 4.0", url = "https://creativecommons.org/licenses/by-sa/4.0/", share_alike = true },
+  { name = "MIT (the syllable inventory and the double-Pinyin tables)", url = "https://opensource.org/license/mit", share_alike = false },
+]
+sources = [
+  { name = "CC-CEDICT", url = "https://www.mdbg.net/chinese/dictionary?page=cc-cedict", lock = "pinyin", input = "cedict.txt" },
+  { name = "FrequencyWords zh_cn (candidate order only)", url = "https://github.com/hermitdave/FrequencyWords", lock = "pinyin", input = "zh_cn_50k.txt" },
+  { name = "The double-Pinyin schemes' published key mappings (小鹤, 微软, 自然码, 智能ABC, 紫光, 拼音加加)", url = "https://zh.wikipedia.org/wiki/%E5%8F%8C%E6%8B%BC" },
+]
+
+[[pack]]
+id   = "zh-Hant"
+name = "Chinese (Traditional), Zhuyin input"
+components = [{ kind = "zhuyin", path = "zhuyin/cedict.bin" }]
+licenses = [
+  { name = "CC BY-SA 4.0", url = "https://creativecommons.org/licenses/by-sa/4.0/", share_alike = true },
+]
+sources = [
+  { name = "CC-CEDICT", url = "https://www.mdbg.net/chinese/dictionary?page=cc-cedict", lock = "zhuyin", input = "cedict.txt" },
+  { name = "FrequencyWords zh_cn (candidate order only)", url = "https://github.com/hermitdave/FrequencyWords", lock = "zhuyin", input = "zh_cn_50k.txt" },
+]
+
+[[pack]]
+id   = "yue"
+name = "Cantonese, Jyutping input"
+components = [{ kind = "jyutping", path = "jyutping/cedict.bin" }]
+licenses = [
+  { name = "CC BY-SA 3.0 (CC-Canto readings, © 2015 Pleco Software)", url = "https://creativecommons.org/licenses/by-sa/3.0/", share_alike = true },
+  { name = "CC BY-SA 4.0 (CC-CEDICT portions)", url = "https://creativecommons.org/licenses/by-sa/4.0/", share_alike = true },
+]
+sources = [
+  { name = "CC-Canto Cantonese readings for CC-CEDICT", url = "https://cantonese.org/download.html", lock = "jyutping", input = "cccedict-canto-readings.txt" },
+  { name = "FrequencyWords zh_cn (candidate order only)", url = "https://github.com/hermitdave/FrequencyWords", lock = "jyutping", input = "zh_cn_50k.txt" },
+]
+
+[[pack]]
+id   = "ja"
+name = "Japanese, kana-kanji conversion"
+components = [
+  { kind = "kanji", path = "kana/mozc-kanji.bin" },
+  { kind = "connection", path = "kana/mozc-connection.bin" },
+]
+licenses = [
+  { name = "BSD-3-Clause (mozc, Google)", url = "https://github.com/google/mozc/blob/add20269d1d3ad433139364dd6f5444c0f3a6c92/LICENSE", share_alike = false },
+  { name = "IPAdic licence (NAIST, with ICOT's conditions: mozc's dictionary data)", url = "https://github.com/google/mozc/blob/add20269d1d3ad433139364dd6f5444c0f3a6c92/LICENSE", share_alike = false },
+  { name = "Public domain (the Okinawa dictionary, in mozc's dictionary data)", url = "https://github.com/google/mozc/blob/add20269d1d3ad433139364dd6f5444c0f3a6c92/LICENSE", share_alike = false },
+]
+sources = [
+  { name = "mozc OSS system dictionary", url = "https://github.com/google/mozc", lock = "kana/mozc-kanji", input = "mozc-dict.tsv" },
+  { name = "mozc connection matrix", url = "https://github.com/google/mozc", lock = "kana/mozc-connection", input = "mozc-connection.txt" },
+]
+
+# The emoji picker: its layout (a curated grid, scripts/gen-emoji-layout.py)
+# and its search catalogue (every fully-qualified emoji with its CLDR name
+# and keywords, scripts/build-emoji.py), both from Unicode's data.
+[[pack]]
+id   = "emoji"
+name = "Emoji picker and search"
+components = [
+  { kind = "layout", path = "layouts/emoji.json" },
+  { kind = "emoji", path = "emoji/catalogue.json" },
+]
+licenses = [
+  { name = "Unicode License v3", url = "https://www.unicode.org/license.txt", share_alike = false },
+]
+sources = [
+  { name = "Unicode emoji data (emoji-test.txt, Emoji 16.0)", url = "https://unicode.org/Public/emoji/16.0/emoji-test.txt" },
+  { name = "CLDR annotations, English (annotations and annotationsDerived, taken 2026-07-17)", url = "https://github.com/unicode-org/cldr/tree/main/common/annotations" },
+]
+
+# Words a keyboard can keep off its suggestion strip (ki-osk's
+# --filter-offensive, off by default); they never restrict what can be
+# typed. Only that option needs this pack.
+[[pack]]
+id   = "offensive"
+name = "Offensive-word lists, for keeping words off the strip"
+components = [
+  { kind = "offensive", path = "offensive/ar.txt" },
+  { kind = "offensive", path = "offensive/cs.txt" },
+  { kind = "offensive", path = "offensive/da.txt" },
+  { kind = "offensive", path = "offensive/de.txt" },
+  { kind = "offensive", path = "offensive/en.txt" },
+  { kind = "offensive", path = "offensive/eo.txt" },
+  { kind = "offensive", path = "offensive/es.txt" },
+  { kind = "offensive", path = "offensive/fa.txt" },
+  { kind = "offensive", path = "offensive/fi.txt" },
+  { kind = "offensive", path = "offensive/fil.txt" },
+  { kind = "offensive", path = "offensive/fr.txt" },
+  { kind = "offensive", path = "offensive/hi.txt" },
+  { kind = "offensive", path = "offensive/hu.txt" },
+  { kind = "offensive", path = "offensive/it.txt" },
+  { kind = "offensive", path = "offensive/ja.txt" },
+  { kind = "offensive", path = "offensive/kab.txt" },
+  { kind = "offensive", path = "offensive/ko.txt" },
+  { kind = "offensive", path = "offensive/nl.txt" },
+  { kind = "offensive", path = "offensive/no.txt" },
+  { kind = "offensive", path = "offensive/pl.txt" },
+  { kind = "offensive", path = "offensive/pt.txt" },
+  { kind = "offensive", path = "offensive/ru.txt" },
+  { kind = "offensive", path = "offensive/sv.txt" },
+  { kind = "offensive", path = "offensive/th.txt" },
+  { kind = "offensive", path = "offensive/tr.txt" },
+  { kind = "offensive", path = "offensive/zh.txt" },
+]
+licenses = [
+  { name = "CC BY 4.0 (LDNOOBW)", url = "https://creativecommons.org/licenses/by/4.0/", share_alike = false },
+  { name = "Apache-2.0 (AOSP LatinIME's English offensive entries)", url = "https://www.apache.org/licenses/LICENSE-2.0", share_alike = false },
+]
+sources = [
+  { name = "List of Dirty, Naughty, Obscene and Otherwise Bad Words", url = "https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words" },
+  { name = "AOSP LatinIME wordlist (its flags=offensive entries)", url = "https://android.googlesource.com/platform/packages/inputmethods/LatinIME/" },
+]

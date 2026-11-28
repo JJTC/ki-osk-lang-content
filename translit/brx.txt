@@ -1,0 +1,104 @@
+# Bodo (Devanagari) from Latin letters, as Bodo is typed in Latin. Bodo's
+# own conventions: w is its vowel ɯ, written ो (mwnse: मोनसे), wo and wi
+# ौ and ै (khwo: खौ, lananwi: लानानै); its p, t and k are written with
+# the aspirated letters फ थ ख (thakhai: थाखाय); the vowel a consonant
+# carries is typed o (bor: बर), so a typed a is mostly ा; ai and ao are
+# ाय and ाव (thanai: थानाय, gejerao: गेजेराव); and ng before a consonant
+# or at a word's end is ं (jadwng: जादों). The lexicon chooses.
+
+script abugida
+virama ्
+cluster 0.2
+schwa 0.8
+final 0.1
+final-virama 2.9
+
+[consonants]
+k    ख:0.3  क:0.5
+kh   ख
+q    क
+g    ग
+gh   घ:0.2
+ch   च  छ:0.8
+c    च:0.1  क:1.4
+j    ज  झ:2
+jh   झ
+z    ज
+t    थ:0.5  त:1.1  ट:0.6
+th   थ
+d    द:0.3  ड:0.5
+dh   ध  द:1
+n    न:0.1
+p    फ  प:0.9
+ph   फ
+f    फ
+b    ब
+bh   भ
+m    म
+y    य
+r    र
+l    ल
+w>v  व
+v    भ:0.4  व:0.6
+sh   श:0.2  स:0.3
+s    स:0.1  श:1.4
+h    ह
+x    क्स
+
+[vowels]
+a     आ/ा:0.3  अ/-:1
+^a    आ/ा:0.1  अ/-:0.4
+aa    आ/ा:0.3
+o     अ/-  ओ/ो:1
+^o    अ/-  ओ/ो:0.8
+oo    ऊ/ू  ओ/ो:1
+i     इ/ि:0.1  ई/ी:1.2
+ee    ई/ी  इ/ि:1
+u     उ/ु  ऊ/ू:0.8
+e     ए/े  ऐ/ै:1.5
+w     ओ/ो:0.2
+wo    औ/ौ  ओ/ो:1.1
+wi    ऐ/ै:0.3  ओइ/ोइ:1
+ai    आय/ाय  ऐ/ै:1  आइ/ाइ:0.5
+ao    आव/ाव  औ/ौ:1
+au    औ/ौ  आउ/ाउ:0.8
+ou    औ/ौ
+ow    औ/ौ:0.1
+ia    इया/िया:0.4  इआ/िआ:0.8
+
+[other]
+ng$   ं
+ng>c  ं:0.4
+ng>v  ं:0.7
+n>c   ं:0.6
+m>c   ं:1
+
+# The Latin letters' names, for abbreviations typed letter by letter
+# (mla: एमएलए), as its web text writes them.
+[letters]
+a  ए
+b  बी
+c  सी
+d  डी
+e  ई
+f  एफ
+g  जी
+h  एच
+i  आई
+j  जे
+k  के
+l  एल
+m  एम
+n  एन
+o  ओ
+p  पी
+q  क्यू
+r  आर
+s  एस
+t  टी
+u  यू
+v  वी
+w  डब्ल्यू
+x  एक्स
+y  वाई
+z  ज़ेड

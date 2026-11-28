@@ -1,0 +1,121 @@
+# Odia (Odia script) from Latin letters, as Odia is typed in Latin. Odia
+# speaks the vowel a consonant carries, typed a or o (bhala: ଭଲ), a for
+# ା as well; t and d are ତ and ଦ or ଟ and ଡ, d also ଡ଼ (odia: ଓଡ଼ିଆ), y is
+# ୟ or ଯ, l ଲ or ଳ, and the lexicon chooses. As Odia writes them: nk is
+# ଙ୍କ (pilanku: ପିଲାଙ୍କୁ), nch ଞ୍ଚ, rt and rdh ର୍ତ୍ତ and ର୍ଦ୍ଧ (kartabya:
+# କର୍ତ୍ତବ୍ୟ), ai mostly ାଇ and au often ାଉ, ru ୃ (drusya: ଦୃଶ୍ୟ), khy and
+# gy କ୍ଷ and ଜ୍ଞ, a last ay or ey େ (marilay: ମାରିଲେ), and n before a
+# consonant ଂ or ଁ (kahinki: କାହିଁକି).
+
+script abugida
+virama ୍
+cluster 0.3
+schwa 0.9
+final 0.8
+final-virama 1.4
+
+[consonants]
+k    କ:0.8
+kh   ଖ:0.1  କ୍ଷ:2
+khy  କ୍ଷ:0.4
+gy   ଜ୍ଞ:0.5
+g    ଗ:0.2
+gh   ଘ
+ng   ଙ:1.5  ଙ୍ଗ:0.9
+nk   ଙ୍କ
+nkh  ଙ୍ଖ:0.5
+nch  ଞ୍ଚ:0.5
+nj   ଞ୍ଜ:0.3
+ch   ଚ:0.3  ଛ:0.4
+chh  ଛ  ଚ୍ଛ:0.8
+c    ଚ:0.1  କ:1.4
+j    ଜ:0.3  ଯ:0.3  ଝ:2.5
+jh   ଝ
+z    ଜ  ଯ:0.8
+t    ତ  ଟ:0.7
+tt   ଟ:0.6  ତ୍ତ:0.2  ଟ୍ଟ:1.1
+th   ଥ:0.4  ଠ:0.3  ତ:1.6
+d    ଦ:0.4  ଡ:0.4  ଡ଼:0.4
+dd   ଡ:0.5  ଦ୍ଦ:0.4  ଡ୍ଡ:1
+dh   ଧ:0.1  ଢ:1  ଢ଼:1.4  ଦ:2
+n    ନ:0.3  ଣ:0.6
+p    ପ
+ph   ଫ
+f    ଫ
+b    ବ
+bh   ଭ
+v    ଵ:0.5  ୱ:0.5  ବ:0.5
+w    ୱ:0.4  ଵ:0.5  ବ:0.6
+m    ମ
+y    ୟ:0.2  ଯ:0.4
+r    ର:0.2  ଡ଼:1.5
+rt   ର୍ତ୍ତ:0.4
+rdh  ର୍ଦ୍ଧ:0.3
+rh   ଢ଼:1  ଡ଼:1
+l    ଲ:0.4  ଳ:0.1
+sh   ଶ:0.1  ଷ:0.5  ସ:1.5
+s    ସ:0.3  ଶ:0.7  ଷ:1.9
+h    ହ:0.9
+x    କ୍ସ  କ୍ଷ:1
+ksh  କ୍ଷ
+
+[vowels]
+a     ଅ/-:0.3  ଆ/ା:0.5
+^a    ଅ/-:0.2  ଆ/ା:0.6
+a$    ଅ/-:0.2  ଆ/ା:0.6
+aa    ଆ/ା:0.2
+o     ଓ/ୋ:0.4  ଅ/-:0.6
+o$    ଓ/ୋ  ଅ/-:0.9
+oo    ଉ/ୁ:0.2  ଓ/ୋ:0.7  ଊ/ୂ:1
+i     ଇ/ି:0.1  ଈ/ୀ:1
+ee    ଈ/ୀ:0.1  ଇ/ି:0.6
+ii    ଈ/ୀ
+u     ଉ/ୁ:0.4  ଊ/ୂ:0.5
+u$    ଉ/ୁ  ଉଁ/ୁଁ:0.8
+uu    ଊ/ୂ
+e     ଏ/େ:0.1
+ai    ଆଇ/ାଇ:0.1  ଐ/ୈ:0.9  ଏଇ/େଇ:0.8
+ei    ଏଇ/େଇ:0.1  ଓଇ/ୋଇ:1
+ay$   ଏ/େ:0.8
+ey$   ଏ/େ:0.5
+oi    ଓଇ/ୋଇ:0.8  ଅଇ/ଇ:1
+ou    ଔ/ୌ:0.1  ଓ/ୋ:0.9
+au    ଔ/ୌ:0.4  ଆଉ/ାଉ:0.1
+ri    ଋ/ୃ:1.1
+ru    ଋ/ୃ:0.5
+
+[other]
+n>c   ଂ:1    ଁ:0.9
+h>c   ଃ:1.4
+ng    ଂ:0.4
+n$    ଂ:1.4  ଁ:1.5
+
+# The Latin letters' names, for abbreviations typed letter by letter
+# (tv: ଟିଭି), as its Wikipedia writes them.
+[letters]
+a  ଏ
+b  ବି
+c  ସି
+d  ଡି
+e  ଇ
+f  ଏଫ୍
+g  ଜି
+h  ଏଚ୍
+i  ଆଇ
+j  ଜେ
+k  କେ
+l  ଏଲ୍
+m  ଏମ୍
+n  ଏନ୍
+o  ଓ
+p  ପି
+q  କ୍ୟୁ
+r  ଆର୍
+s  ଏସ୍
+t  ଟି
+u  ୟୁ
+v  ଭି
+w  ଡବ୍ଲ୍ୟୁ
+x  ଏକ୍ସ
+y  ୱାଇ
+z  ଜେଡ୍

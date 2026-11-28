@@ -1,0 +1,107 @@
+# Meitei (Manipuri) in the Bengali script from Latin letters, as Meitei
+# is typed in Latin: as for its Meetei Mayek table (mni), a consonant
+# carries the vowel a, and a typed a may be that or া, the long one
+# (mahak: মহাক); ei is ৈ (leibak: লৈবাক), ou ৌ (thoudang: থৌদাং), oi ওই
+# or ওয় (oina: ওইনা, eikhoi: ঐখোয়), w ৱ (waphom: ৱাফম). A syllable's
+# last ng is ং (amasung: অমসুং), its last t ৎ (numit: নুমিৎ), and its
+# other last consonants are written bare (thabak: থবক) or joined to the
+# next with the hasanta (mahakna: মহাক্না). The lexicon chooses.
+
+script abugida
+virama ্
+cluster 0.4
+schwa 0.3
+final 0.1
+final-virama 3
+acronym 0.9
+
+[consonants]
+k    ক
+kh   খ  ক্ষ:2
+q    ক
+g    গ
+gh   ঘ
+ng   ঙ:0.4  ঙ্গ:1
+ch   চ  ছ:1
+c    চ  ক:1
+j    জ  য:1.5  ঝ:2
+jh   ঝ
+z    জ
+t    ত  ট:1.4
+th   থ  ঠ:1.5
+d    দ  ড:1.5
+dh   ধ  ঢ:2
+n    ন  ণ:1.4
+p    প
+ph   ফ
+f    ফ
+b    ব
+bh   ভ
+v    ভ:0.4  ৱ:0.7  ব:1
+w    ৱ  ব:1
+m    ম
+y    য়  য:1
+r    র
+l    ল
+s    স:0.2  শ:0.3  ষ:2
+sh   শ  স:0.8  ষ:1
+h    হ:0.2
+x    ক্স
+
+[vowels]
+a     অ/-:0.4  আ/া:0.4
+a$    অ/-  আ/া:3.5
+aa    আ/া  অ/-:2
+i     ই/ি:0.3  ঈ/ী:0.3
+ee    ঈ/ী  ই/ি:1
+u     উ/ু  ঊ/ূ:1
+oo    উ/ু  ঊ/ূ:1  ও/ো:1
+e     এ/ে  ঐ/ৈ:1.6
+ei    ঐ/ৈ  এই/েই:1.5
+ey    ঐ/ৈ:0.5
+o     ও/ো  অ/-:1.9  ঔ/ৌ:1.5
+ou    ঔ/ৌ
+ow    ঔ/ৌ:0.5
+au    ঔ/ৌ:0.8  আউ/াউ:0.5
+ao    আও/াও  ঔ/ৌ:1
+ai    আই/াই  আয়/ায়:0.4  ঐ/ৈ:1.4
+oi    ওই/োই  ওয়/োয়:0.3
+ui    উই/ুই  উয়/ুয়:0.5
+ri    ঋ/ৃ:2
+
+[other]
+ng$   ং
+ng>c  ং  ঙ্:1.5
+n>c   ং:1.3
+t$    ৎ
+t>c   ৎ:0.2
+
+# The Latin letters' names, for abbreviations typed letter by letter
+# (mla: এমএলএ), as its web text writes them.
+[letters]
+a  এ
+b  বি
+c  সি
+d  ডি
+e  ই
+f  এফ
+g  জি
+h  এইচ
+i  আই
+j  জে
+k  কে
+l  এল
+m  এম
+n  এন
+o  ও
+p  পি
+q  কিউ
+r  আর
+s  এস
+t  টি
+u  ইউ
+v  ভি
+w  ডব্লিউ
+x  এক্স
+y  ওয়াই
+z  জেড

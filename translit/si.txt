@@ -1,0 +1,124 @@
+# Sinhala from Latin letters, as Sinhala is typed in Latin ("Singlish").
+# Sinhala writes the vowel it speaks between consonants, so two consonants
+# typed together are joined by the al-lakuna, as is a word's last
+# consonant (wadan: වදන්); r and y after one join as its rakaransaya and
+# yansaya, which Sinhala text writes with a zero-width joiner after the
+# al-lakuna: the second way of `r` and `y` below begins with one (U+200D),
+# invisible here, and reads only after a consonant. v and w are both ව, t
+# and d both the dental and the retroflex letter, e mostly the æ of ඇ, and
+# the lexicon chooses.
+# English words, which the language writes in its script too, are typed
+# as English spells them: c, ck, sch, o, er, y and tion have English
+# ways too, at a cost.
+# Its costs are fitted to how people romanized the Dakshina dataset's
+# training words (CC BY-SA 4.0; make fit-translit, NOTICES.md), each
+# held to the one first written here.
+
+script abugida
+virama ්
+cluster 0.4
+schwa 3.1
+final 2.4
+final-virama 0
+
+[consonants]
+k    ක
+kh   ඛ  ක:1
+g    ග  ඟ:1
+gh   ඝ  ග:1
+ch   ච
+c    ච  ක:1.5
+c>v  ච  ස:1.5  ක:1.5
+ck   ක්ක:0.5
+sch  ස්ක:0.5
+chh  ඡ  ච:1
+j    ජ
+jh   ඣ  ජ:1
+gn   ඥ  ග්න:1
+ny   ඤ:0.1
+t    ට:0.2  ත:0.4
+tt   ට්ට  ත්ත:0.5
+th   ත  ථ:1    ට:1.7
+d    ඩ:0.5  ද
+dd   ඩ්ඩ  ද්ද:0.5
+dh   ද:0.4  ධ:0.4  ඪ:2
+n    න:0.4  ණ:0.5
+nd   ඳ:0.2  න්ද:0.5  ණ්ඩ:1.5
+nn   න්න  ණ්ණ:1
+ng   ඟ:0.7  න්ග:1.5
+p    ප
+ph   ඵ  ෆ:0.5
+f    ෆ
+b    බ
+bh   භ  බ:1.1
+mb   ඹ  ම්බ:0.8
+m    ම:0.1
+y    ය:0.1  ‍ය:0.4
+r    ර  ‍ර:0.4
+l    ල  ළ:0.6
+ll   ල්ල  ළ්ළ:1
+v    ව
+w    ව
+sh   ශ:0.2  ෂ:0.3
+s    ස:0.3  ශ:1.2
+h    හ:0.7
+x    ක්ෂ
+
+[vowels]
+a     අ/-:0.2  ආ/ා:0.8  ඇ/ැ:1.7
+^a    අ/-:0.1  ආ/ා:0.8  ඇ/ැ:0.7
+a$    අ/-:0.3  ආ/ා:0.6
+aa    ආ/ා  ඈ/ෑ:2
+ae    ඇ/ැ
+aae   ඈ/ෑ
+i     ඉ/ි:0.6  ඊ/ී:0.6
+ee    ඊ/ී  ඒ/ේ:0.5
+ii    ඊ/ී
+u     උ/ු:0.4  ඌ/ූ:0.9
+oo    ඌ/ූ  ඕ/ෝ:0.5
+uu    ඌ/ූ
+e     එ/ෙ:0.1  ඇ/ැ:0.5  ඒ/ේ:0.3  ඈ/ෑ:1.2
+ei    එයි/ෙයි:0.3  ඒ/ේ:1
+ai    ඓ/ෛ:0.1  අයි/යි:0.9
+o     ඔ/ො  ඕ/ෝ:0.3  ආ/ා:2.3
+au    ඖ/ෞ  අවු/වු:1
+ru    ඍ/ෘ:1.5
+
+[other]
+er$   ර්:1.5
+y$    ි:2
+tion  ෂන්:1
+n>c   ං:0.8
+m>c   ං:0.8
+ng$   ං
+n$    ං:2
+
+# The Latin letters' names, for abbreviations typed letter by letter
+# (tv: ටීවී), as the language's Wikipedia writes them.
+[letters]
+a  ඒ
+b  බී
+c  සී
+d  ඩී
+e  ඊ
+f  එෆ්
+g  ජී
+h  එච්
+i  අයි
+j  ජේ
+k  කේ
+l  එල්
+m  එම්
+n  එන්
+o  ඕ
+p  පී
+q  කිව්
+r  ආර්
+s  එස්
+t  ටී
+u  යූ
+v  වී
+w  ඩබ්ලිව්
+x  එක්ස්
+y  වයි
+z  ඉසෙඩ්
