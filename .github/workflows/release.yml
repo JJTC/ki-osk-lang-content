@@ -27,6 +27,9 @@ name: release language content
 #                                       (`tar -xJf … -C /usr/share/ki-osk`)
 #   ki-osk-lang-corpora-<version>.tar.xz  the training text (refreshes)
 #   SHA256SUMS
+#
+# Then the format crate, osk-data <version>, goes to crates.io (the
+# `crate` job), unless that version is there already.
 
 on:
   push:
@@ -162,3 +165,55 @@ jobs:
           set -euo pipefail
           gh release edit "$TAG" --target "$GITHUB_SHA" --draft=false --latest \
             --title "Language content $TAG" --notes-file "$RUNNER_TEMP/notes.md"
+
+  # Through crates.io's trusted publishing: the crate's settings name this
+  # repository and this workflow, and the job trades its GitHub token for
+  # a short-lived crates.io one, so no token is kept. The first version
+  # was published by hand, which trusted publishing needs.
+  crate:
+    name: osk-data on crates.io
+    needs: release
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      id-token: write
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Is this version on crates.io
+        id: c
+        run: |
+          set -euo pipefail
+          version=$(python3 scripts/version.py get)
+          # The sparse index cargo reads: one JSON line per version, 404
+          # for a crate never published.
+          code=$(curl -sS -o "$RUNNER_TEMP/index" -w '%{http_code}' https://index.crates.io/os/k-/osk-data)
+          case $code in
+            200) there=$(python3 -I -c 'import json, sys; print(any(json.loads(l)["vers"] == sys.argv[2] for l in open(sys.argv[1])))' \
+                   "$RUNNER_TEMP/index" "$version") ;;
+            404) there=False ;;
+            *) echo "crates.io's index answered $code"; exit 1 ;;
+          esac
+          echo "osk-data $version on crates.io: $there"
+          echo "publish=$([ "$there" = True ] && echo false || echo true)" >> "$GITHUB_OUTPUT"
+
+      - uses: ./.github/actions/rust
+        if: steps.c.outputs.publish == 'true'
+        with:
+          cache-key: crate
+
+      - uses: rust-lang/crates-io-auth-action@v1
+        if: steps.c.outputs.publish == 'true'
+        id: auth
+
+      - name: cargo publish
+        if: steps.c.outputs.publish == 'true'
+        env:
+          CARGO_REGISTRY_TOKEN: ${{ steps.auth.outputs.token }}
+        run: cargo publish --locked -p osk-data

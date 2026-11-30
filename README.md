@@ -6,8 +6,9 @@ dictionaries and input-method tables. Three packs are shared by every
 language: the text rules (`rules`), the emoji picker (`emoji`) and the
 offensive-word lists (`offensive`).
 
-The repository also holds the format crate (`crates/osk-data`), which
-ki-osk reads the files with, and the builders that write them
+The repository also holds the format crate (`crates/osk-data`, on
+crates.io under the data's version), which ki-osk reads the files with,
+and the builders that write them
 (`crates/osk-data-tools`). `LANGUAGES.md` lists every layout and what it
 can do.
 

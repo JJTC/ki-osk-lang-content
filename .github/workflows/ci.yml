@@ -40,6 +40,9 @@ jobs:
       - run: cargo clippy --locked --workspace --all-targets --all-features -- -D warnings
       - name: cargo test (includes every committed file decoding)
         run: cargo test --locked --workspace --all-features
+      # What release.yml publishes: packaged, and built from the package.
+      - name: osk-data packages for crates.io
+        run: cargo publish --dry-run --locked -p osk-data
 
   data:
     name: lock + packs

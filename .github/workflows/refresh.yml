@@ -240,16 +240,20 @@ jobs:
           workspace: ki-osk
           cache-key: verify
       # Every ki-osk build below reads osk-data from this checkout rather
-      # than the tag ki-osk pins, so the new crate is what is tested. Not
-      # --locked from here on: ki-osk's lockfile pins the tagged crate,
-      # and cargo keeps a locked version over a patch ("patch ... was not
-      # used"), so the lock entry moves onto the patch first.
+      # than the release ki-osk pins, so the new crate is what is tested.
+      # Patched for crates.io and for this repository's tags, whichever
+      # the ref takes it from (cargo warns of the other). Not --locked
+      # from here on: ki-osk's lockfile pins the released crate, and cargo
+      # keeps a locked version over a patch ("patch ... was not used"), so
+      # the lock entry moves onto the patch first.
       - name: Patch ki-osk's osk-data to this checkout
         working-directory: ki-osk
         run: |
           set -euo pipefail
           mkdir -p .cargo
           {
+            echo '[patch.crates-io]'
+            echo 'osk-data = { path = "../ki-osk-lang-content/crates/osk-data" }'
             echo '[patch."https://github.com/jjtc/ki-osk-lang-content"]'
             echo 'osk-data = { path = "../ki-osk-lang-content/crates/osk-data" }'
           } >> .cargo/config.toml
